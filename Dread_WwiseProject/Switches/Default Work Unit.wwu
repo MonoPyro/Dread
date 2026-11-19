@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{90C8CD89-296D-460E-B704-B2814B80EC6A}" SchemaVersion="133">
 	<Switches>
-		<WorkUnit Name="Default Work Unit" ID="{90C8CD89-296D-460E-B704-B2814B80EC6A}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{90C8CD89-296D-460E-B704-B2814B80EC6A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Dread" ID="{79F707E9-A8B2-47B5-841A-2EF3A60AF352}" ShortID="1010182465">
+					<ChildrenList>
+						<SwitchGroup Name="Group_Surface" ID="{79D13E0C-A014-422D-B1FD-80A94D43BD72}">
+							<ChildrenList>
+								<Switch Name="Rock" ID="{2005F3FA-5210-4BF9-8CBE-BBBDBE7C1D19}"/>
+								<Switch Name="Concrete" ID="{C0FA0C49-4304-4528-917A-93B000661DF5}"/>
+								<Switch Name="Grate" ID="{85440923-43F3-43A0-8518-6DB269DAB755}"/>
+								<Switch Name="Gravel" ID="{A0202C6C-3C9D-4AD1-AE76-4FBFA8B9FFB2}"/>
+								<Switch Name="Metal" ID="{8188F9CD-F48B-4068-AF12-18D261B0894A}"/>
+								<Switch Name="Wood" ID="{41B53FF4-EE0C-4A37-B671-BE5EBB56DC06}"/>
+								<Switch Name="Water" ID="{7C458490-C40A-4137-A66F-4CF5A003D2DD}"/>
+							</ChildrenList>
+						</SwitchGroup>
+						<SwitchGroup Name="Group_Material" ID="{7D7D668A-AB69-4819-9D32-7BD7E6C8370C}">
+							<ChildrenList>
+								<Switch Name="Water" ID="{A57DC26D-C8FD-4209-A8FE-2C2D39392055}"/>
+								<Switch Name="Metal" ID="{5D6F5504-C3DD-439B-A273-0FA7251B770D}"/>
+								<Switch Name="Paper" ID="{0B8FE075-808C-4308-95E7-185DF9218872}"/>
+								<Switch Name="Wood" ID="{02DCF7FD-AF14-4A69-9588-E8CC38D9EA4D}"/>
+								<Switch Name="Glass" ID="{DB399F18-50E3-4BDD-8AF8-2FDDAA44C0A0}"/>
+								<Switch Name="Stone" ID="{151D08F8-E216-42CC-86E9-DF4B3E8D3F27}"/>
+							</ChildrenList>
+						</SwitchGroup>
+						<SwitchGroup Name="Group_Door" ID="{6823FD4D-D9BB-4362-9FE9-FFCFA8A840BA}">
+							<ChildrenList>
+								<Switch Name="Slide" ID="{4D1DC7EE-C45C-4676-8CEA-15A86CDD52E8}"/>
+								<Switch Name="Grille" ID="{AC94EEF8-F18F-461D-92D8-25FEEBE680AC}"/>
+								<Switch Name="Hydraulic" ID="{DBD0D097-3340-4FD4-96BE-EBC06959E033}"/>
+								<Switch Name="Hatch" ID="{0970FD75-50BF-4BF5-BD31-0EFEB0C233CD}"/>
+							</ChildrenList>
+						</SwitchGroup>
+						<SwitchGroup Name="Group_Item" ID="{5644B0F5-8961-42FC-AA91-6FB661227A5C}">
+							<ChildrenList>
+								<Switch Name="Fuse" ID="{28A504A8-4920-4712-B0E4-4A30493D815E}"/>
+								<Switch Name="Key" ID="{793E50E6-C101-4263-96AC-14FD8E18820F}"/>
+								<Switch Name="Card" ID="{E88EE1A2-F605-4C53-80AE-EDBFCC580FB8}"/>
+							</ChildrenList>
+						</SwitchGroup>
+						<SwitchGroup Name="Group_Clue" ID="{EEC0D518-A198-437B-B9A0-D657E2BCE1C3}">
+							<ChildrenList>
+								<Switch Name="Visual" ID="{678E6D66-5FAB-44ED-B0B3-CF0ADE7DB164}"/>
+								<Switch Name="Code" ID="{2BE746B2-0E27-4139-B598-0737444E2BBC}"/>
+								<Switch Name="Tool" ID="{444DAF84-4767-490F-9E74-6EA82C13552A}"/>
+							</ChildrenList>
+						</SwitchGroup>
+						<SwitchGroup Name="Group_Lever" ID="{26419EE3-7130-4FF3-BA19-885003D8275B}">
+							<ChildrenList>
+								<Switch Name="Push" ID="{45040490-4FAB-4136-9BDE-5AC787666443}"/>
+								<Switch Name="Pull" ID="{BE87517E-6A58-4AFC-970A-12E9DA620E0B}"/>
+							</ChildrenList>
+						</SwitchGroup>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</Switches>
 </WwiseDocument>

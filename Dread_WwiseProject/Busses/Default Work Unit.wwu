@@ -3,13 +3,26 @@
 	<Busses>
 		<WorkUnit Name="Default Work Unit" ID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}" PersistMode="Standalone">
 			<ChildrenList>
-				<Bus Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
-					<ReferenceList>
-						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
-							<ObjectRef Name="System" ID="{67AF5A1D-D426-4948-AC1A-70A991CD0A44}" WorkUnitID="{7CA91ECE-2BD9-4DC0-95CD-09EF1D246418}"/>
-						</Reference>
-					</ReferenceList>
-				</Bus>
+				<Folder Name="Dread" ID="{28F08248-C7B2-43F0-87B6-8E0791A2F4FB}" ShortID="280800705">
+					<ChildrenList>
+						<Bus Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+							<ReferenceList>
+								<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+									<ObjectRef Name="System" ID="{67AF5A1D-D426-4948-AC1A-70A991CD0A44}" WorkUnitID="{7CA91ECE-2BD9-4DC0-95CD-09EF1D246418}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Bus Name="SFX" ID="{21A789BF-F160-4B67-893D-AE3EE5FA3205}"/>
+								<Bus Name="Amb" ID="{09702DDE-86A7-4A82-ADC8-06783B5C7311}"/>
+								<Bus Name="Music" ID="{1905BFEE-62C8-4811-BB12-FD8281F7F756}"/>
+								<Bus Name="UI" ID="{53F09C53-D139-4631-8F34-E8279326F34E}"/>
+								<AuxBus Name="Aux_Reverb_Tunnel" ID="{00A91E06-2814-4667-AE4A-4F4BDD9353B2}"/>
+								<AuxBus Name="Aux_Reverb_Room" ID="{F5F4BE40-6028-4088-8A06-B07C0DE717F2}"/>
+								<AuxBus Name="Aux_Reverb_Stairs" ID="{5EB25144-7D90-481A-AD75-41835B3157A4}"/>
+							</ChildrenList>
+						</Bus>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Busses>

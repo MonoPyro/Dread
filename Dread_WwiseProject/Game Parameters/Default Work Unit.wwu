@@ -1,6 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{629EA508-D04E-4A70-A091-9300F87FE804}" SchemaVersion="133">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{629EA508-D04E-4A70-A091-9300F87FE804}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{629EA508-D04E-4A70-A091-9300F87FE804}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Dread" ID="{BCC59F33-D4F5-479D-BCA2-75BC4532F3CD}" ShortID="24225763">
+					<ChildrenList>
+						<GameParameter Name="Tension" ID="{517EF90C-8953-474A-9A32-01824046A723}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="Player_Speed" ID="{54F2FB37-240A-4C99-A3BA-D6250E3D6ECA}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="Player_Stress" ID="{EB82C617-4233-4291-8C27-27E05EF9F389}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="Impact_Velocity" ID="{E618445F-5263-4CE9-ABD6-5A4225008BBF}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="Rotation_Speed" ID="{7323F7DE-2B95-4374-B891-1C5E98DFE90C}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="Distance_To_Surface" ID="{F59B6036-D925-4D7F-BB6A-1B26EA1C5379}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="Light_Flicker" ID="{1CF9B1DD-0A94-4E74-B2DA-5A6CEEB86CB3}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="Power_Level" ID="{3B7083B3-8B64-4397-9D04-3E6834CDE615}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+							</PropertyList>
+						</GameParameter>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>

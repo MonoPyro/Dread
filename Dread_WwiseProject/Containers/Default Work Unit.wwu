@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}" SchemaVersion="133">
 	<Containers>
-		<WorkUnit Name="Default Work Unit" ID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Dread" ID="{D8FF4223-FF24-4E8C-B699-4100005439ED}" ShortID="1036431949">
+					<ChildrenList>
+						<PropertyContainer Name="Mix_Dread" ID="{1BB2AF6F-1D9C-4EF1-8499-307F03777568}" ShortID="749526814">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Folder Name="Movements" ID="{A1F9ED37-2AB8-4091-874F-2A9012F08E52}" ShortID="839002059"/>
+								<Folder Name="Ambiances" ID="{62471B38-E583-4A2E-8AA9-1AA305102562}" ShortID="89208906"/>
+								<Folder Name="Player" ID="{F4EE13BC-D1B9-4B2E-B691-9E4DAF1712C9}" ShortID="965094282"/>
+								<Folder Name="Objects" ID="{FFCA0A85-A667-422E-8346-EAC34DEB24E1}" ShortID="808113839"/>
+								<Folder Name="Doors" ID="{11E5B129-AF89-4708-A803-FF439EBC1B8E}" ShortID="699438569"/>
+								<Folder Name="Puzzles" ID="{46AB3EA1-BCBB-4DFD-95B7-E0FA98635367}" ShortID="46589963"/>
+								<Folder Name="Environment" ID="{F4402251-65D6-46B0-A379-8D2D5E24E1FB}" ShortID="764724132"/>
+								<Folder Name="Stairs&amp;Surface" ID="{043A0875-814D-4BBF-992F-BA94BF4375DC}" ShortID="967671679"/>
+								<Folder Name="Music" ID="{ADD4F353-0E92-43CC-AB23-F12CD6F7BA49}" ShortID="180578858"/>
+								<Folder Name="UI" ID="{FAE82CF9-AE2E-4F30-9FDE-A089C0FE2C3D}" ShortID="29192887"/>
+							</ChildrenList>
+						</PropertyContainer>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</Containers>
 </WwiseDocument>

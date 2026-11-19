@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{79E94C96-8018-443C-8837-5545F4667158}" SchemaVersion="133">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{79E94C96-8018-443C-8837-5545F4667158}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{79E94C96-8018-443C-8837-5545F4667158}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Dread" ID="{0E1BA472-B86C-48FB-8760-F10EB161F84E}" ShortID="637706750">
+					<ChildrenList>
+						<StateGroup Name="Group_Zone" ID="{98FF19C8-EE4D-4AA7-BA0F-3A4878966EF1}">
+							<ChildrenList>
+								<State Name="None" ID="{E93DBE70-2784-476B-BB22-D5B19C49738B}"/>
+								<State Name="Tunnel" ID="{54CEE670-B588-439E-BDA8-046CEEE3F3CA}"/>
+								<State Name="Stairs" ID="{037ABE0A-1D5D-43E9-9F0E-487030B0F681}"/>
+								<State Name="Surface" ID="{8097F40F-6F8C-4802-985A-BA16A7190EE7}"/>
+								<State Name="EngineRoom" ID="{D00620DD-9274-4E9A-B05F-AF19916D08CA}"/>
+							</ChildrenList>
+						</StateGroup>
+						<StateGroup Name="Group_Power" ID="{559EE89C-C1C4-4B76-AF6C-49947BF41F29}">
+							<ChildrenList>
+								<State Name="None" ID="{6888701C-56FE-49EF-9CBA-87A504048723}"/>
+								<State Name="On" ID="{A1334126-A87C-424A-8430-889AA5D9E720}"/>
+								<State Name="Off" ID="{87427648-A08F-4364-BFCF-6AAD43293A4B}"/>
+							</ChildrenList>
+						</StateGroup>
+						<StateGroup Name="Group_Player" ID="{3ECE0BFE-98CA-4214-B146-14045D30495A}">
+							<ChildrenList>
+								<State Name="None" ID="{A29CB70B-AEEA-4F99-8162-147CA5855D96}"/>
+								<State Name="Exploration" ID="{94CD2A11-9F56-41DD-8026-312A22FFA871}"/>
+								<State Name="Inspection" ID="{47D047CE-2E58-40AC-869E-EBD1564DC797}"/>
+							</ChildrenList>
+						</StateGroup>
+						<StateGroup Name="Group_Puzzle" ID="{0222BB26-D3AA-4FDD-8A5C-FD4C523C3430}">
+							<ChildrenList>
+								<State Name="None" ID="{6C453BED-C5C6-4452-9169-8CB7B9DB9CAD}"/>
+								<State Name="Idle" ID="{E5BFF8D1-B5CC-45A4-BBE7-1C4FBB92D6C3}"/>
+								<State Name="Clue" ID="{02E9C735-E289-4D15-86A6-91812960B244}"/>
+								<State Name="Solved" ID="{5D0012B0-299A-4523-89DA-E651BDB83F58}"/>
+							</ChildrenList>
+						</StateGroup>
+						<StateGroup Name="Group_Game" ID="{BB68687B-E2E8-430A-85BD-F8B9C9497962}">
+							<ChildrenList>
+								<State Name="None" ID="{A6AA318E-3F37-4818-99B7-3108742A9C5F}"/>
+								<State Name="Playing" ID="{0994013B-561B-48CC-B6AA-8B263F4563BB}"/>
+								<State Name="Pause" ID="{D7694710-EA62-4EE3-B506-B31590E261DF}"/>
+								<State Name="Cinematic" ID="{8EB12AAA-08B9-4A69-B7A6-A6E0F3E273FA}"/>
+							</ChildrenList>
+						</StateGroup>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</States>
 </WwiseDocument>
