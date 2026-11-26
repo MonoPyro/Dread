@@ -18,6 +18,36 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Objects" ID="{EFFAD50F-D18E-47D1-A50C-17975C860A40}" ShortID="390453056">
+					<ChildrenList>
+						<Event Name="Event_Play_PickUpObject" ID="{1B9D52DD-7F1D-402A-916E-C0558E39C9BF}">
+							<ChildrenList>
+								<Action Name="" ID="{71E5BA28-27C7-4F0B-836E-71775EB9C94F}" ShortID="950932605">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="PickUpObject2" ID="{E0160C28-9B76-470C-9B3E-E58ABFC50546}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Player" ID="{AC0C0AD3-F298-4AC9-A191-79516438668C}" ShortID="966119190">
+					<ChildrenList>
+						<Event Name="Event_Play_Flashlight" ID="{86AB8DDC-6EA0-4692-97ED-656BA647B1C6}">
+							<ChildrenList>
+								<Action Name="" ID="{FC50F9EB-888E-4AAB-8F5D-C43CB0BF0DE7}" ShortID="439363551">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Flashlight" ID="{6A46AB79-4E08-4951-9F76-0A8228EE665C}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

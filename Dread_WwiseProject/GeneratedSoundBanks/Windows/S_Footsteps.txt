@@ -28,7 +28,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	381268658	FTSP_Stones_Mono_03	.cache\B9\{B94CBFD8-A281-1B2F-3F33-F67F0203F5EA}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Stones\FTSP_Stones_Mono_03		43296
 	413244997	FTSP_Ground_Mono_01	.cache\D3\{D3B4B4F5-FB71-8CCC-66E8-8E769CB9094C}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_01		56928
 	435192078	FTSP_Stones_Mono_01	.cache\51\{51DC5F06-B67D-FF37-C16A-CDDB2E95A12F}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Stones\FTSP_Stones_Mono_01		43296
-	490280734	FTSP_Pavement_Tiles_Mono_06	.cache\1D\{1D05BE60-E824-EB87-D11B-FBCF8CDC761F}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Pavement\FTSP_Pavement_Tiles_Mono_06		48000
 	524133797	FTSP_Ground_Mono_06	.cache\E6\{E691DEA4-4654-2B1D-3028-C67ED26FAF8F}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_06		56928
 	550220303	FTSP_Pavement_Tiles_Mono_04	.cache\8A\{8AE9DC2D-9DDC-317D-4CF2-B19010810FCF}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Pavement\FTSP_Pavement_Tiles_Mono_04		48000
 	551795281	FTSP_Ground_Mono_03	.cache\0D\{0DE3B644-7C0A-9F6E-B08F-D0B03561D68E}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_03		56928

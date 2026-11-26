@@ -1,0 +1,47 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2303646605",
+    "Type": "User",
+    "GUID": "{C0BE8FB6-69D6-495C-8E63-DFE40CD631F6}",
+    "Language": "SFX",
+    "Hash": "{9FE12921-EE25-1FF3-7D82-091A105B7320}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Player\\S_Flashlight",
+    "ShortName": "S_Flashlight",
+    "Path": "S_Flashlight.bnk",
+    "Media": [
+     {
+      "Id": "920152561",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FlashLight.wav",
+      "CachePath": "9E/{9E5E5DFA-E577-4C21-0A7D-D5833668FA88}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "943668193",
+      "Name": "Event_Play_Flashlight",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\Event_Play_Flashlight",
+      "GUID": "{86AB8DDC-6EA0-4692-97ED-656BA647B1C6}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.624",
+      "DurationMax": "0.624",
+      "MediaRefs": [
+       {
+        "Id": "920152561"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{8F3997FF-288F-46FC-112A-DE691B8D3098}"
+ }
+}

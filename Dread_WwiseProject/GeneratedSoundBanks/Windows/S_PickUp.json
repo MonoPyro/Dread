@@ -1,0 +1,47 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3170948851",
+    "Type": "User",
+    "GUID": "{73D6A2E4-034F-4978-8D17-9B0A182B56FF}",
+    "Language": "SFX",
+    "Hash": "{D0FCE303-01A5-E545-5E1D-22BAAD9792E9}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Objects\\S_PickUp",
+    "ShortName": "S_PickUp",
+    "Path": "S_PickUp.bnk",
+    "Media": [
+     {
+      "Id": "482346995",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PickUpObject2.wav",
+      "CachePath": "64/{64B5DD5B-4C55-1FEE-A4FB-76B47A16B77A}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2533760062",
+      "Name": "Event_Play_PickUpObject",
+      "ObjectPath": "\\Events\\Default Work Unit\\Objects\\Event_Play_PickUpObject",
+      "GUID": "{1B9D52DD-7F1D-402A-916E-C0558E39C9BF}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.7102948",
+      "DurationMax": "0.7102948",
+      "MediaRefs": [
+       {
+        "Id": "482346995"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{6F6281A4-4691-D5A9-DCF2-E1A785675517}"
+ }
+}

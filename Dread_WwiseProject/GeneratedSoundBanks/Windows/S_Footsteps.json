@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{04E96C6A-7B05-4F23-BFAB-A6201CDAA6B8}",
     "Language": "SFX",
-    "Hash": "{8E1B8EAB-44CD-5A66-3D6F-29433589E8C4}",
+    "Hash": "{011BD0C1-5FE1-1E5F-2F8D-F8384F691D43}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Movements\\S_Footsteps",
     "ShortName": "S_Footsteps",
     "Path": "S_Footsteps.bnk",
@@ -126,14 +126,6 @@
       "Location": "Memory",
       "ShortName": "FTSP_Stones_Mono_01.wav",
       "CachePath": "51/{51DC5F06-B67D-FF37-C16A-CDDB2E95A12F}.wem"
-     },
-     {
-      "Id": "490280734",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "FTSP_Pavement_Tiles_Mono_06.wav",
-      "CachePath": "1D/{1D05BE60-E824-EB87-D11B-FBCF8CDC761F}.wem"
      },
      {
       "Id": "524133797",
@@ -318,9 +310,6 @@
           "Id": "227341021"
          },
          {
-          "Id": "490280734"
-         },
-         {
           "Id": "550220303"
          },
          {
@@ -500,6 +489,6 @@
     ]
    }
   ],
-  "FileHash": "{6BC48EF8-E11B-794F-DEFB-3F0E5879883A}"
+  "FileHash": "{4E836C39-922B-4B52-B819-B3B3F37865D5}"
  }
 }

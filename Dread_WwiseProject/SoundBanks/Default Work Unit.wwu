@@ -14,6 +14,28 @@
 						</SoundBank>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Objects" ID="{9FC58A0E-D3BA-46BA-875D-4E088C7E4D1D}" ShortID="540401046">
+					<ChildrenList>
+						<SoundBank Name="S_PickUp" ID="{73D6A2E4-034F-4978-8D17-9B0A182B56FF}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Event_Play_PickUpObject" ID="{1B9D52DD-7F1D-402A-916E-C0558E39C9BF}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Player" ID="{29F4D087-A6E8-4316-91A4-33CCB49D2757}" ShortID="777735723">
+					<ChildrenList>
+						<SoundBank Name="S_Flashlight" ID="{C0BE8FB6-69D6-495C-8E63-DFE40CD631F6}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Event_Play_Flashlight" ID="{86AB8DDC-6EA0-4692-97ED-656BA647B1C6}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundBanks>
