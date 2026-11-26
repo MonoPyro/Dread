@@ -1,0 +1,47 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	500583147	Group_Zone			\Default Work Unit\Dread\Group_Zone	
+	1576715044	Group_Power			\Default Work Unit\Dread\Group_Power	
+	2098676259	Group_Game			\Default Work Unit\Dread\Group_Game	
+	2170586670	Group_Player			\Default Work Unit\Dread\Group_Player	
+	2514836585	Group_Puzzle			\Default Work Unit\Dread\Group_Puzzle	
+
+State	ID	Name	State Group			Notes
+	140602250	EngineRoom	Group_Zone			
+	748895195	None	Group_Zone			
+	1289942167	Stairs	Group_Zone			
+	1834394558	Surface	Group_Zone			
+	3059984139	Tunnel	Group_Zone			
+	748895195	None	Group_Power			
+	930712164	Off	Group_Power			
+	1651971902	On	Group_Power			
+	748895195	None	Group_Game			
+	1838596016	Cinematic	Group_Game			
+	1852808225	Playing	Group_Game			
+	3092587493	Pause	Group_Game			
+	337304483	Inspection	Group_Player			
+	748895195	None	Group_Player			
+	2582085496	Exploration	Group_Player			
+	748895195	None	Group_Puzzle			
+	1874288895	Idle	Group_Puzzle			
+	4072605218	Clue	Group_Puzzle			
+	4249573878	Solved	Group_Puzzle			
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	393239870	SFX			\Default Work Unit\Dread\Main Audio Bus\SFX	
+	1117531639	Amb			\Default Work Unit\Dread\Main Audio Bus\Amb	
+	1551306167	UI			\Default Work Unit\Dread\Main Audio Bus\UI	
+	2246998526	Main Audio Bus			\Default Work Unit\Dread\Main Audio Bus	
+	3991942870	Music			\Default Work Unit\Dread\Main Audio Bus\Music	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	872599329	Aux_Reverb_Stairs			\Default Work Unit\Dread\Main Audio Bus\Aux_Reverb_Stairs	
+	3145795002	Aux_Reverb_Room			\Default Work Unit\Dread\Main Audio Bus\Aux_Reverb_Room	
+	3569439137	Aux_Reverb_Tunnel			\Default Work Unit\Dread\Main Audio Bus\Aux_Reverb_Tunnel	
+
+Effect plug-ins	ID	Name	Type				Notes
+	2995775460	Room_Small	Wwise RoomVerb			
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+

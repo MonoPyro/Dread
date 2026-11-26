@@ -17,7 +17,19 @@
 								<Bus Name="Music" ID="{1905BFEE-62C8-4811-BB12-FD8281F7F756}"/>
 								<Bus Name="UI" ID="{53F09C53-D139-4631-8F34-E8279326F34E}"/>
 								<AuxBus Name="Aux_Reverb_Tunnel" ID="{00A91E06-2814-4667-AE4A-4F4BDD9353B2}"/>
-								<AuxBus Name="Aux_Reverb_Room" ID="{F5F4BE40-6028-4088-8A06-B07C0DE717F2}"/>
+								<AuxBus Name="Aux_Reverb_Room" ID="{F5F4BE40-6028-4088-8A06-B07C0DE717F2}">
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<EffectSlot Name="" ID="{9588982E-28FE-49A4-BBFC-2507B94B67AF}" ShortID="939369766">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<ObjectRef Name="Room_Small" ID="{577F1466-A63B-47F7-98BD-C56E433F8B5D}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</ObjectList>
+									</ObjectLists>
+								</AuxBus>
 								<AuxBus Name="Aux_Reverb_Stairs" ID="{5EB25144-7D90-481A-AD75-41835B3157A4}"/>
 							</ChildrenList>
 						</Bus>

@@ -1,0 +1,505 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "42671628",
+    "Type": "User",
+    "GUID": "{04E96C6A-7B05-4F23-BFAB-A6201CDAA6B8}",
+    "Language": "SFX",
+    "Hash": "{8E1B8EAB-44CD-5A66-3D6F-29433589E8C4}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Movements\\S_Footsteps",
+    "ShortName": "S_Footsteps",
+    "Path": "S_Footsteps.bnk",
+    "Media": [
+     {
+      "Id": "20175429",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Pavement_Tiles_Mono_03.wav",
+      "CachePath": "2E/{2E8332D6-8F91-BABA-7D8E-E34538964B95}.wem"
+     },
+     {
+      "Id": "20206946",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Ground_Mono_04.wav",
+      "CachePath": "4A/{4ACF93C2-DD2A-FB0A-4DAD-F0EF45E7B16C}.wem"
+     },
+     {
+      "Id": "51595707",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_02.wav",
+      "CachePath": "98/{98D6A037-14AF-617C-9B70-D21C29546A92}.wem"
+     },
+     {
+      "Id": "53527193",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Stones_Mono_02.wav",
+      "CachePath": "30/{30FB661B-D7B5-1857-9043-2CE03035CA21}.wem"
+     },
+     {
+      "Id": "210228816",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Ground_Mono_05.wav",
+      "CachePath": "4D/{4DFD6C63-8CF4-1CB6-0F66-062CCD3427CB}.wem"
+     },
+     {
+      "Id": "213759131",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Stones_Mono_04.wav",
+      "CachePath": "43/{4313C98E-B77C-21A3-3900-355580168715}.wem"
+     },
+     {
+      "Id": "227341021",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Pavement_Tiles_Mono_02.wav",
+      "CachePath": "E3/{E32B62BC-DC66-703E-B51F-8BF2628B81E3}.wem"
+     },
+     {
+      "Id": "264345401",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Low_Metal_Mono_05.wav",
+      "CachePath": "D3/{D3F7F8C5-B994-534E-571D-A2F8D6759E35}.wem"
+     },
+     {
+      "Id": "276290092",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Low_Metal_Mono_01.wav",
+      "CachePath": "79/{7964BA69-A4E3-AA3A-2BA3-90F0D9020014}.wem"
+     },
+     {
+      "Id": "321999438",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Low_Metal_Mono_04.wav",
+      "CachePath": "7B/{7B58CF93-D8FA-150F-84F7-4F9CAE8EF12E}.wem"
+     },
+     {
+      "Id": "347476850",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_04.wav",
+      "CachePath": "C1/{C139AF69-82E3-FAB6-9443-ECB29948C00A}.wem"
+     },
+     {
+      "Id": "381268658",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Stones_Mono_03.wav",
+      "CachePath": "B9/{B94CBFD8-A281-1B2F-3F33-F67F0203F5EA}.wem"
+     },
+     {
+      "Id": "413244997",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Ground_Mono_01.wav",
+      "CachePath": "D3/{D3B4B4F5-FB71-8CCC-66E8-8E769CB9094C}.wem"
+     },
+     {
+      "Id": "435192078",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Stones_Mono_01.wav",
+      "CachePath": "51/{51DC5F06-B67D-FF37-C16A-CDDB2E95A12F}.wem"
+     },
+     {
+      "Id": "490280734",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Pavement_Tiles_Mono_06.wav",
+      "CachePath": "1D/{1D05BE60-E824-EB87-D11B-FBCF8CDC761F}.wem"
+     },
+     {
+      "Id": "524133797",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Ground_Mono_06.wav",
+      "CachePath": "E6/{E691DEA4-4654-2B1D-3028-C67ED26FAF8F}.wem"
+     },
+     {
+      "Id": "550220303",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Pavement_Tiles_Mono_04.wav",
+      "CachePath": "8A/{8AE9DC2D-9DDC-317D-4CF2-B19010810FCF}.wem"
+     },
+     {
+      "Id": "551795281",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Ground_Mono_03.wav",
+      "CachePath": "0D/{0DE3B644-7C0A-9F6E-B08F-D0B03561D68E}.wem"
+     },
+     {
+      "Id": "559384747",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Stones_Mono_05.wav",
+      "CachePath": "CC/{CCD07B57-1E80-F4A2-267F-B16A018F4420}.wem"
+     },
+     {
+      "Id": "570678132",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Low_Metal_Mono_06.wav",
+      "CachePath": "FB/{FB2DB6D5-17D0-24E1-3B1D-AAE7C0E952C6}.wem"
+     },
+     {
+      "Id": "595859147",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_06.wav",
+      "CachePath": "68/{683CF4D9-BA62-4A51-EF59-6DC6D9894B84}.wem"
+     },
+     {
+      "Id": "613888474",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Pavement_Tiles_Mono_05.wav",
+      "CachePath": "27/{274340B0-2458-C85C-100B-9F076CB577A5}.wem"
+     },
+     {
+      "Id": "708838124",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Low_Metal_Mono_02.wav",
+      "CachePath": "89/{89A124D6-2359-C0DC-639C-E31A388892FE}.wem"
+     },
+     {
+      "Id": "797678794",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_05.wav",
+      "CachePath": "F7/{F7E76C05-0B36-C113-9287-2776B00DCB49}.wem"
+     },
+     {
+      "Id": "823778164",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Pavement_Tiles_Mono_01.wav",
+      "CachePath": "98/{983A9929-A8B7-E51E-A1E8-282CF8401DDB}.wem"
+     },
+     {
+      "Id": "842403353",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Low_Metal_Mono_03.wav",
+      "CachePath": "4B/{4B8F7ECC-13B1-1778-7F81-04442125104B}.wem"
+     },
+     {
+      "Id": "889926420",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_03.wav",
+      "CachePath": "26/{26AF7702-48E9-A670-61E2-967DCAD11383}.wem"
+     },
+     {
+      "Id": "938025142",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Ground_Mono_02.wav",
+      "CachePath": "D2/{D2E0539F-AA94-784F-C0E7-4FA61E287DC7}.wem"
+     },
+     {
+      "Id": "1046324099",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Stones_Mono_06.wav",
+      "CachePath": "45/{45148D22-C286-ABEC-688E-542171ECA6AF}.wem"
+     },
+     {
+      "Id": "1054407450",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_01.wav",
+      "CachePath": "93/{93E90590-EACC-B76F-A5DD-9D60F0BF3B27}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "4099058107",
+      "Name": "Event_Play_Switch_Footsteps",
+      "ObjectPath": "\\Events\\Default Work Unit\\Movements\\Event_Play_Switch_Footsteps",
+      "GUID": "{A0C8238B-7D39-4F44-997E-2A2B2CDB0178}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.45",
+      "DurationMax": "0.625",
+      "AuxBusRefs": [
+       {
+        "Id": "3145795002",
+        "Name": "Aux_Reverb_Room",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\Aux_Reverb_Room",
+        "GUID": "{F5F4BE40-6028-4088-8A06-B07C0DE717F2}"
+       }
+      ],
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "310279762",
+         "Id": "4164757166",
+         "GUID": "{85440923-43F3-43A0-8518-6DB269DAB755}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "264345401"
+         },
+         {
+          "Id": "276290092"
+         },
+         {
+          "Id": "321999438"
+         },
+         {
+          "Id": "570678132"
+         },
+         {
+          "Id": "708838124"
+         },
+         {
+          "Id": "842403353"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "310279762",
+         "Id": "841620460",
+         "GUID": "{C0FA0C49-4304-4528-917A-93B000661DF5}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "20175429"
+         },
+         {
+          "Id": "227341021"
+         },
+         {
+          "Id": "490280734"
+         },
+         {
+          "Id": "550220303"
+         },
+         {
+          "Id": "613888474"
+         },
+         {
+          "Id": "823778164"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "310279762",
+         "Id": "2185786256",
+         "GUID": "{A0202C6C-3C9D-4AD1-AE76-4FBFA8B9FFB2}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "20206946"
+         },
+         {
+          "Id": "210228816"
+         },
+         {
+          "Id": "413244997"
+         },
+         {
+          "Id": "524133797"
+         },
+         {
+          "Id": "551795281"
+         },
+         {
+          "Id": "938025142"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "310279762",
+         "Id": "2473969246",
+         "GUID": "{8188F9CD-F48B-4068-AF12-18D261B0894A}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "264345401"
+         },
+         {
+          "Id": "276290092"
+         },
+         {
+          "Id": "321999438"
+         },
+         {
+          "Id": "570678132"
+         },
+         {
+          "Id": "708838124"
+         },
+         {
+          "Id": "842403353"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "310279762",
+         "Id": "2058049674",
+         "GUID": "{41B53FF4-EE0C-4A37-B671-BE5EBB56DC06}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "51595707"
+         },
+         {
+          "Id": "347476850"
+         },
+         {
+          "Id": "595859147"
+         },
+         {
+          "Id": "797678794"
+         },
+         {
+          "Id": "889926420"
+         },
+         {
+          "Id": "1054407450"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "310279762",
+         "Id": "2144363834",
+         "GUID": "{2005F3FA-5210-4BF9-8CBE-BBBDBE7C1D19}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "53527193"
+         },
+         {
+          "Id": "213759131"
+         },
+         {
+          "Id": "381268658"
+         },
+         {
+          "Id": "435192078"
+         },
+         {
+          "Id": "559384747"
+         },
+         {
+          "Id": "1046324099"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "310279762",
+      "Name": "Group_Surface",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface",
+      "GUID": "{79D13E0C-A014-422D-B1FD-80A94D43BD72}",
+      "Switches": [
+       {
+        "Id": "841620460",
+        "Name": "Concrete",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Concrete",
+        "GUID": "{C0FA0C49-4304-4528-917A-93B000661DF5}"
+       },
+       {
+        "Id": "2058049674",
+        "Name": "Wood",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Wood",
+        "GUID": "{41B53FF4-EE0C-4A37-B671-BE5EBB56DC06}"
+       },
+       {
+        "Id": "2144363834",
+        "Name": "Rock",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Rock",
+        "GUID": "{2005F3FA-5210-4BF9-8CBE-BBBDBE7C1D19}"
+       },
+       {
+        "Id": "2185786256",
+        "Name": "Gravel",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Gravel",
+        "GUID": "{A0202C6C-3C9D-4AD1-AE76-4FBFA8B9FFB2}"
+       },
+       {
+        "Id": "2473969246",
+        "Name": "Metal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Metal",
+        "GUID": "{8188F9CD-F48B-4068-AF12-18D261B0894A}"
+       },
+       {
+        "Id": "2654748154",
+        "Name": "Water",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Water",
+        "GUID": "{7C458490-C40A-4137-A66F-4CF5A003D2DD}"
+       },
+       {
+        "Id": "4164757166",
+        "Name": "Grate",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Grate",
+        "GUID": "{85440923-43F3-43A0-8518-6DB269DAB755}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{6BC48EF8-E11B-794F-DEFB-3F0E5879883A}"
+ }
+}

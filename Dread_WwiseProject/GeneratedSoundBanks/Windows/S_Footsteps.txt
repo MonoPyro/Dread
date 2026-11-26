@@ -1,0 +1,47 @@
+Event	ID	Name			Wwise Object Path	Notes
+	4099058107	Event_Play_Switch_Footsteps			\Default Work Unit\Movements\Event_Play_Switch_Footsteps	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	310279762	Group_Surface			\Default Work Unit\Dread\Group_Surface	
+
+Switch	ID	Name	Switch Group			Notes
+	841620460	Concrete	Group_Surface			
+	2058049674	Wood	Group_Surface			
+	2144363834	Rock	Group_Surface			
+	2185786256	Gravel	Group_Surface			
+	2473969246	Metal	Group_Surface			
+	2654748154	Water	Group_Surface			
+	4164757166	Grate	Group_Surface			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	20175429	FTSP_Pavement_Tiles_Mono_03	.cache\2E\{2E8332D6-8F91-BABA-7D8E-E34538964B95}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Pavement\FTSP_Pavement_Tiles_Mono_03		48000
+	20206946	FTSP_Ground_Mono_04	.cache\4A\{4ACF93C2-DD2A-FB0A-4DAD-F0EF45E7B16C}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_04		56928
+	51595707	FTSP_Creaking_Wood_Floor_Mono_02	.cache\98\{98D6A037-14AF-617C-9B70-D21C29546A92}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Wood\FTSP_Creaking_Wood_Floor_Mono_02		60096
+	53527193	FTSP_Stones_Mono_02	.cache\30\{30FB661B-D7B5-1857-9043-2CE03035CA21}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Stones\FTSP_Stones_Mono_02		43296
+	210228816	FTSP_Ground_Mono_05	.cache\4D\{4DFD6C63-8CF4-1CB6-0F66-062CCD3427CB}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_05		56928
+	213759131	FTSP_Stones_Mono_04	.cache\43\{4313C98E-B77C-21A3-3900-355580168715}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Stones\FTSP_Stones_Mono_04		43296
+	227341021	FTSP_Pavement_Tiles_Mono_02	.cache\E3\{E32B62BC-DC66-703E-B51F-8BF2628B81E3}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Pavement\FTSP_Pavement_Tiles_Mono_02		48000
+	264345401	FTSP_Low_Metal_Mono_05	.cache\D3\{D3F7F8C5-B994-534E-571D-A2F8D6759E35}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Metal\FTSP_Low_Metal_Mono_05		51168
+	276290092	FTSP_Low_Metal_Mono_01	.cache\79\{7964BA69-A4E3-AA3A-2BA3-90F0D9020014}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Metal\FTSP_Low_Metal_Mono_01		51072
+	321999438	FTSP_Low_Metal_Mono_04	.cache\7B\{7B58CF93-D8FA-150F-84F7-4F9CAE8EF12E}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Metal\FTSP_Low_Metal_Mono_04		51168
+	347476850	FTSP_Creaking_Wood_Floor_Mono_04	.cache\C1\{C139AF69-82E3-FAB6-9443-ECB29948C00A}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Wood\FTSP_Creaking_Wood_Floor_Mono_04		60096
+	381268658	FTSP_Stones_Mono_03	.cache\B9\{B94CBFD8-A281-1B2F-3F33-F67F0203F5EA}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Stones\FTSP_Stones_Mono_03		43296
+	413244997	FTSP_Ground_Mono_01	.cache\D3\{D3B4B4F5-FB71-8CCC-66E8-8E769CB9094C}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_01		56928
+	435192078	FTSP_Stones_Mono_01	.cache\51\{51DC5F06-B67D-FF37-C16A-CDDB2E95A12F}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Stones\FTSP_Stones_Mono_01		43296
+	490280734	FTSP_Pavement_Tiles_Mono_06	.cache\1D\{1D05BE60-E824-EB87-D11B-FBCF8CDC761F}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Pavement\FTSP_Pavement_Tiles_Mono_06		48000
+	524133797	FTSP_Ground_Mono_06	.cache\E6\{E691DEA4-4654-2B1D-3028-C67ED26FAF8F}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_06		56928
+	550220303	FTSP_Pavement_Tiles_Mono_04	.cache\8A\{8AE9DC2D-9DDC-317D-4CF2-B19010810FCF}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Pavement\FTSP_Pavement_Tiles_Mono_04		48000
+	551795281	FTSP_Ground_Mono_03	.cache\0D\{0DE3B644-7C0A-9F6E-B08F-D0B03561D68E}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_03		56928
+	559384747	FTSP_Stones_Mono_05	.cache\CC\{CCD07B57-1E80-F4A2-267F-B16A018F4420}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Stones\FTSP_Stones_Mono_05		43296
+	570678132	FTSP_Low_Metal_Mono_06	.cache\FB\{FB2DB6D5-17D0-24E1-3B1D-AAE7C0E952C6}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Metal\FTSP_Low_Metal_Mono_06		51168
+	595859147	FTSP_Creaking_Wood_Floor_Mono_06	.cache\68\{683CF4D9-BA62-4A51-EF59-6DC6D9894B84}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Wood\FTSP_Creaking_Wood_Floor_Mono_06		60096
+	613888474	FTSP_Pavement_Tiles_Mono_05	.cache\27\{274340B0-2458-C85C-100B-9F076CB577A5}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Pavement\FTSP_Pavement_Tiles_Mono_05		48000
+	708838124	FTSP_Low_Metal_Mono_02	.cache\89\{89A124D6-2359-C0DC-639C-E31A388892FE}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Metal\FTSP_Low_Metal_Mono_02		51168
+	797678794	FTSP_Creaking_Wood_Floor_Mono_05	.cache\F7\{F7E76C05-0B36-C113-9287-2776B00DCB49}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Wood\FTSP_Creaking_Wood_Floor_Mono_05		60096
+	823778164	FTSP_Pavement_Tiles_Mono_01	.cache\98\{983A9929-A8B7-E51E-A1E8-282CF8401DDB}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Pavement\FTSP_Pavement_Tiles_Mono_01		47904
+	842403353	FTSP_Low_Metal_Mono_03	.cache\4B\{4B8F7ECC-13B1-1778-7F81-04442125104B}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Metal\FTSP_Low_Metal_Mono_03		51168
+	889926420	FTSP_Creaking_Wood_Floor_Mono_03	.cache\26\{26AF7702-48E9-A670-61E2-967DCAD11383}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Wood\FTSP_Creaking_Wood_Floor_Mono_03		60096
+	938025142	FTSP_Ground_Mono_02	.cache\D2\{D2E0539F-AA94-784F-C0E7-4FA61E287DC7}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_02		56928
+	1046324099	FTSP_Stones_Mono_06	.cache\45\{45148D22-C286-ABEC-688E-542171ECA6AF}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Stones\FTSP_Stones_Mono_06		43296
+	1054407450	FTSP_Creaking_Wood_Floor_Mono_01	.cache\93\{93E90590-EACC-B76F-A5DD-9D60F0BF3B27}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Wood\FTSP_Creaking_Wood_Floor_Mono_01		60096
+

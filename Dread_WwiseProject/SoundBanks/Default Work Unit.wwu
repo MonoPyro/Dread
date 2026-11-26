@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{82E79A86-CDB1-4A12-BD10-EA02EA1F9438}" SchemaVersion="133">
 	<SoundBanks>
-		<WorkUnit Name="Default Work Unit" ID="{82E79A86-CDB1-4A12-BD10-EA02EA1F9438}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{82E79A86-CDB1-4A12-BD10-EA02EA1F9438}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Movements" ID="{0C0A4C46-0749-4411-986A-7DF2CC05505E}" ShortID="81682586">
+					<ChildrenList>
+						<SoundBank Name="S_Footsteps" ID="{04E96C6A-7B05-4F23-BFAB-A6201CDAA6B8}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Event_Play_Switch_Footsteps" ID="{A0C8238B-7D39-4F44-997E-2A2B2CDB0178}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundBanks>
 </WwiseDocument>

@@ -15,7 +15,964 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<Folder Name="Movements" ID="{A1F9ED37-2AB8-4091-874F-2A9012F08E52}" ShortID="839002059"/>
+								<Folder Name="Movements" ID="{A1F9ED37-2AB8-4091-874F-2A9012F08E52}" ShortID="839002059">
+									<ChildrenList>
+										<SwitchContainer Name="Switch_Footsteps" ID="{972514D3-ED5D-4EE9-8461-C5C81DEE6980}" ShortID="264996152">
+											<PropertyList>
+												<Property Name="OverridePositioning" Type="bool" Value="True"/>
+												<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="DefaultSwitchOrState">
+													<ObjectRef Name="Concrete" ID="{C0FA0C49-4304-4528-917A-93B000661DF5}" WorkUnitID="{90C8CD89-296D-460E-B704-B2814B80EC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+												<Reference Name="SwitchGroupOrStateGroup">
+													<ObjectRef Name="Group_Surface" ID="{79D13E0C-A014-422D-B1FD-80A94D43BD72}" WorkUnitID="{90C8CD89-296D-460E-B704-B2814B80EC6A}"/>
+												</Reference>
+												<Reference Name="UserAuxSend0">
+													<ObjectRef Name="Aux_Reverb_Room" ID="{F5F4BE40-6028-4088-8A06-B07C0DE717F2}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<RandomSequenceContainer Name="Wood" ID="{D5F45D0D-1A8F-4BB7-AAFA-DBAB253E4DFB}" ShortID="503890472">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_01" ID="{61B4A7C8-6ED0-44B2-BDEF-6BEDC8CE60A4}" ShortID="112382838">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_01" ID="{A3EDB222-100A-4D91-982E-194D18CD6AC9}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_01.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="1054407450"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_01" ID="{A3EDB222-100A-4D91-982E-194D18CD6AC9}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_02" ID="{25496629-F20D-4A0D-A331-F9B6386EB7EA}" ShortID="660782571">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_02" ID="{15CC28DB-C5B5-4B56-A640-803ED47E7A44}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_02.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="51595707"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_02" ID="{15CC28DB-C5B5-4B56-A640-803ED47E7A44}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_03" ID="{CB12A5ED-3B03-484E-8BB7-6D79629C372E}" ShortID="680668888">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_03" ID="{2633AB08-EF7C-4918-8C1A-5C655CD1F7AE}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_03.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="889926420"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_03" ID="{2633AB08-EF7C-4918-8C1A-5C655CD1F7AE}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_04" ID="{CD07C191-DFEE-411C-B9F3-16DD3759FBC1}" ShortID="228702582">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_04" ID="{278E473E-9973-4F7F-AE68-8B4170D2BFA6}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_04.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="347476850"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_04" ID="{278E473E-9973-4F7F-AE68-8B4170D2BFA6}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_05" ID="{163656F3-A503-4767-81D0-C176F4DB12B9}" ShortID="281265875">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_05" ID="{D5CD5136-BE99-41E8-BAEF-659DDBD7305F}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_05.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="797678794"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_05" ID="{D5CD5136-BE99-41E8-BAEF-659DDBD7305F}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_06" ID="{7E019A32-CE91-444B-9CCB-04F03CDD7888}" ShortID="410483925">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_06" ID="{FE21CFF6-C547-4C00-873C-2F9242680EBE}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_06.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="595859147"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_06" ID="{FE21CFF6-C547-4C00-873C-2F9242680EBE}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+													</ChildrenList>
+												</RandomSequenceContainer>
+												<RandomSequenceContainer Name="Ground" ID="{1960C21A-A1E4-43FD-A03B-604D84455F04}" ShortID="954687394">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<Sound Name="FTSP_Ground_Mono_01" ID="{E64E9CBD-4F61-415B-B137-740C95390B68}" ShortID="380719451">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Ground_Mono_01" ID="{20511ACA-544C-4FDA-B9F0-9C4A86547886}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Ground_Mono_01.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="413244997"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Ground_Mono_01" ID="{20511ACA-544C-4FDA-B9F0-9C4A86547886}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Ground_Mono_02" ID="{5CC69DDC-532C-4226-9FF3-CFC6FCCD63DF}" ShortID="661852045">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Ground_Mono_02" ID="{7E0A5643-C977-48CB-8AC4-393276CDDAA6}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Ground_Mono_02.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="938025142"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Ground_Mono_02" ID="{7E0A5643-C977-48CB-8AC4-393276CDDAA6}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Ground_Mono_03" ID="{FB92DF12-0B42-4C76-B436-E6906273C640}" ShortID="466045289">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Ground_Mono_03" ID="{8CD6ECAA-2C07-4B9A-818C-B5A6C72D3B0A}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Ground_Mono_03.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="551795281"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Ground_Mono_03" ID="{8CD6ECAA-2C07-4B9A-818C-B5A6C72D3B0A}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Ground_Mono_04" ID="{14DBAA9E-7D97-482E-A468-931E992A94E9}" ShortID="200587898">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Ground_Mono_04" ID="{573A5FF7-15E1-4193-998C-469C71E4DDB6}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Ground_Mono_04.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="20206946"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Ground_Mono_04" ID="{573A5FF7-15E1-4193-998C-469C71E4DDB6}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Ground_Mono_05" ID="{4369177D-1D4D-4551-A7A1-D817D980C222}" ShortID="734378706">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Ground_Mono_05" ID="{F2CFA92F-1C6E-44D3-9F3D-44B305490E2A}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Ground_Mono_05.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="210228816"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Ground_Mono_05" ID="{F2CFA92F-1C6E-44D3-9F3D-44B305490E2A}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Ground_Mono_06" ID="{6C252FC4-2841-482C-89A3-5C7B1393985F}" ShortID="101764591">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Ground_Mono_06" ID="{EE0F7405-96D1-4509-B60D-5502420F0DB9}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Ground_Mono_06.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="524133797"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Ground_Mono_06" ID="{EE0F7405-96D1-4509-B60D-5502420F0DB9}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+													</ChildrenList>
+												</RandomSequenceContainer>
+												<RandomSequenceContainer Name="Metal" ID="{F6A9C91A-12C1-40C6-A504-DFED0CA49F8C}" ShortID="197956332">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<Sound Name="FTSP_Low_Metal_Mono_01" ID="{4294719A-F984-4830-BCE7-54CF29398520}" ShortID="868222213">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Low_Metal_Mono_01" ID="{5CA1E09C-0322-4E91-8C2C-536A984D3D08}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Low_Metal_Mono_01.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="276290092"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Low_Metal_Mono_01" ID="{5CA1E09C-0322-4E91-8C2C-536A984D3D08}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Low_Metal_Mono_02" ID="{2F6D98A5-161E-4A4A-9BA6-35720AE8A5AB}" ShortID="261933172">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Low_Metal_Mono_02" ID="{5073954D-8DD8-4ACE-B2AB-ACCF46DC0F98}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Low_Metal_Mono_02.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="708838124"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Low_Metal_Mono_02" ID="{5073954D-8DD8-4ACE-B2AB-ACCF46DC0F98}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Low_Metal_Mono_03" ID="{7F574F8B-B0E5-4369-9280-6B349EE69816}" ShortID="416067333">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Low_Metal_Mono_03" ID="{67E04982-C0DA-492D-A919-FED6E4EAB6C1}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Low_Metal_Mono_03.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="842403353"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Low_Metal_Mono_03" ID="{67E04982-C0DA-492D-A919-FED6E4EAB6C1}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Low_Metal_Mono_04" ID="{7B0DDE44-28CA-4E73-B318-772806C9ECE9}" ShortID="980323429">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Low_Metal_Mono_04" ID="{3F519969-BC8D-42C1-83FA-C76F09F9117B}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Low_Metal_Mono_04.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="321999438"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Low_Metal_Mono_04" ID="{3F519969-BC8D-42C1-83FA-C76F09F9117B}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Low_Metal_Mono_05" ID="{7DFA8164-9DF0-44AC-AAFB-94CBCC814FE5}" ShortID="488820129">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Low_Metal_Mono_05" ID="{706B2F84-7B21-4598-850B-230BCD4BD793}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Low_Metal_Mono_05.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="264345401"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Low_Metal_Mono_05" ID="{706B2F84-7B21-4598-850B-230BCD4BD793}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Low_Metal_Mono_06" ID="{05E843D0-C562-4DCD-878F-D81B4BD933D6}" ShortID="609056933">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Low_Metal_Mono_06" ID="{B6A99067-D2DD-40FA-B56C-C11891374AC1}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Low_Metal_Mono_06.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="570678132"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Low_Metal_Mono_06" ID="{B6A99067-D2DD-40FA-B56C-C11891374AC1}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+													</ChildrenList>
+												</RandomSequenceContainer>
+												<RandomSequenceContainer Name="Pavement" ID="{7D0681DA-5F56-4D0A-B3A9-6F95109BB2CF}" ShortID="1061776650">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<Sound Name="FTSP_Pavement_Tiles_Mono_01" ID="{E88C06B0-88BA-4037-A527-AB5AA9963E10}" ShortID="479044068">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Pavement_Tiles_Mono_01" ID="{BADCD5F2-AFA6-485C-8181-68D7E7F6197A}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Pavement_Tiles_Mono_01.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="823778164"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Pavement_Tiles_Mono_01" ID="{BADCD5F2-AFA6-485C-8181-68D7E7F6197A}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Pavement_Tiles_Mono_02" ID="{1BEF80FD-506A-405A-BA34-CC58B4FD0C48}" ShortID="274424005">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Pavement_Tiles_Mono_02" ID="{F096B693-0903-4300-987C-CDBAB0349BED}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Pavement_Tiles_Mono_02.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="227341021"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Pavement_Tiles_Mono_02" ID="{F096B693-0903-4300-987C-CDBAB0349BED}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Pavement_Tiles_Mono_03" ID="{DE2D54AC-D89E-4684-9B59-94263009F819}" ShortID="179277826">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Pavement_Tiles_Mono_03" ID="{87FD268A-ED54-49B8-B9A6-4EEED200FF10}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Pavement_Tiles_Mono_03.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="20175429"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Pavement_Tiles_Mono_03" ID="{87FD268A-ED54-49B8-B9A6-4EEED200FF10}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Pavement_Tiles_Mono_04" ID="{EC94A321-5E4E-4C1C-B94F-BF16F67BE417}" ShortID="181958803">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Pavement_Tiles_Mono_04" ID="{CA648D05-4AB4-4A83-873B-B08283BBB92B}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Pavement_Tiles_Mono_04.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="550220303"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Pavement_Tiles_Mono_04" ID="{CA648D05-4AB4-4A83-873B-B08283BBB92B}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Pavement_Tiles_Mono_05" ID="{8FEB55D1-B2BD-4CE1-96C3-CAA424E4CD9D}" ShortID="221868116">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Pavement_Tiles_Mono_05" ID="{BC147608-6076-4260-9AE8-30EB50F39EE1}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Pavement_Tiles_Mono_05.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="613888474"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Pavement_Tiles_Mono_05" ID="{BC147608-6076-4260-9AE8-30EB50F39EE1}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Pavement_Tiles_Mono_06" ID="{39DAD50A-EF3A-4CB8-B0A6-EC00C4F48757}" ShortID="662240385">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Pavement_Tiles_Mono_06" ID="{CBA5B48A-DCBF-4CB4-A976-CCEADD5CBF7F}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Pavement_Tiles_Mono_06.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="490280734"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Pavement_Tiles_Mono_06" ID="{CBA5B48A-DCBF-4CB4-A976-CCEADD5CBF7F}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+													</ChildrenList>
+												</RandomSequenceContainer>
+												<RandomSequenceContainer Name="Sand" ID="{7132724C-AC40-4B38-A64F-1706F868F9DC}" ShortID="551948835">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<Sound Name="FTSP_Sand_Mono_01" ID="{C2F45934-9BEC-4F37-9AA7-F2DE43F8B719}" ShortID="795489881">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Sand_Mono_01" ID="{F03D71B5-E7BF-48DC-800F-207A3018556A}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Sand_Mono_01.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="916313068"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Sand_Mono_01" ID="{F03D71B5-E7BF-48DC-800F-207A3018556A}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Sand_Mono_02" ID="{1B4D05F6-A01B-476A-BEEE-21B498CCA690}" ShortID="273157043">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Sand_Mono_02" ID="{0C4F4550-7BCE-475C-8C89-6F4956EEEEEC}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Sand_Mono_02.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="355700611"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Sand_Mono_02" ID="{0C4F4550-7BCE-475C-8C89-6F4956EEEEEC}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Sand_Mono_03" ID="{507E15AA-F64C-4614-A242-7053DE63498F}" ShortID="117853329">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Sand_Mono_03" ID="{587F7261-9CF7-4161-B9C6-FFFA1B08B821}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Sand_Mono_03.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="472558885"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Sand_Mono_03" ID="{587F7261-9CF7-4161-B9C6-FFFA1B08B821}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Sand_Mono_04" ID="{DC33CD9B-71A9-451A-B118-DB72153FE36B}" ShortID="603146080">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Sand_Mono_04" ID="{3C80C549-9EBA-4D44-9700-D8D9E7E3C622}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Sand_Mono_04.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="873284781"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Sand_Mono_04" ID="{3C80C549-9EBA-4D44-9700-D8D9E7E3C622}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Sand_Mono_05" ID="{D808DF5C-A77B-48BD-AFB0-68C20DBDC721}" ShortID="1172720">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Sand_Mono_05" ID="{5AD24F9C-C351-4705-AEFC-794820036CBE}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Sand_Mono_05.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="417114079"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Sand_Mono_05" ID="{5AD24F9C-C351-4705-AEFC-794820036CBE}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Sand_Mono_06" ID="{CE0F0B84-B6E9-4F20-80E3-310494BEECB0}" ShortID="373750297">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Sand_Mono_06" ID="{20DCBC46-1F3A-4665-BB8D-6FB9C1A5336F}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Sand_Mono_06.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="941760122"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Sand_Mono_06" ID="{20DCBC46-1F3A-4665-BB8D-6FB9C1A5336F}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+													</ChildrenList>
+												</RandomSequenceContainer>
+												<RandomSequenceContainer Name="Stones" ID="{CC77E935-BBB8-40A1-9D2D-5B2A5CE8FD26}" ShortID="814965742">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<Sound Name="FTSP_Stones_Mono_01" ID="{87EB1C69-3111-40ED-9F41-13E46085E8F6}" ShortID="269143277">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Stones_Mono_01" ID="{C88FE4C5-3859-4228-AB8E-21C83DC587BB}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Stones_Mono_01.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="435192078"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Stones_Mono_01" ID="{C88FE4C5-3859-4228-AB8E-21C83DC587BB}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Stones_Mono_02" ID="{D9235072-7B4B-4E64-B64A-9CFDB883CE50}" ShortID="676280519">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Stones_Mono_02" ID="{6E69B0B1-81A9-44ED-96FE-CE07A1DE9F19}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Stones_Mono_02.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="53527193"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Stones_Mono_02" ID="{6E69B0B1-81A9-44ED-96FE-CE07A1DE9F19}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Stones_Mono_03" ID="{E2BFACB1-1F3F-4C1B-8DEA-F39757BF5B87}" ShortID="1044842023">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Stones_Mono_03" ID="{92C76693-B226-4DE6-9F55-FE2D33A63840}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Stones_Mono_03.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="381268658"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Stones_Mono_03" ID="{92C76693-B226-4DE6-9F55-FE2D33A63840}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Stones_Mono_04" ID="{181CC8C9-9B03-40F7-8140-09BEA2CEFB73}" ShortID="90114635">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Stones_Mono_04" ID="{8B69C6E1-7AB2-4C3D-800F-E859D3932B62}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Stones_Mono_04.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="213759131"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Stones_Mono_04" ID="{8B69C6E1-7AB2-4C3D-800F-E859D3932B62}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Stones_Mono_05" ID="{6D4DDF03-5DB5-40B3-AB7A-3373E8E444C5}" ShortID="466983562">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Stones_Mono_05" ID="{4A79CF48-84BB-4015-882E-1E49168B27C3}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Stones_Mono_05.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="559384747"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Stones_Mono_05" ID="{4A79CF48-84BB-4015-882E-1E49168B27C3}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FTSP_Stones_Mono_06" ID="{458D13DB-5236-4280-8D6A-A68CD53BBC77}" ShortID="909085044">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FTSP_Stones_Mono_06" ID="{5A163DAA-5718-479C-B0CB-52225E9406EB}">
+																	<Language>SFX</Language>
+																	<AudioFile>FTSP_Stones_Mono_06.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="1046324099"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FTSP_Stones_Mono_06" ID="{5A163DAA-5718-479C-B0CB-52225E9406EB}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+													</ChildrenList>
+												</RandomSequenceContainer>
+											</ChildrenList>
+											<GroupingInfo>
+												<GroupingBehaviorList>
+													<GroupingBehavior>
+														<ItemRef Name="Wood" ID="{D5F45D0D-1A8F-4BB7-AAFA-DBAB253E4DFB}"/>
+													</GroupingBehavior>
+													<GroupingBehavior>
+														<ItemRef Name="Ground" ID="{1960C21A-A1E4-43FD-A03B-604D84455F04}"/>
+													</GroupingBehavior>
+													<GroupingBehavior>
+														<ItemRef Name="Metal" ID="{F6A9C91A-12C1-40C6-A504-DFED0CA49F8C}"/>
+													</GroupingBehavior>
+													<GroupingBehavior>
+														<ItemRef Name="Stones" ID="{CC77E935-BBB8-40A1-9D2D-5B2A5CE8FD26}"/>
+													</GroupingBehavior>
+													<GroupingBehavior>
+														<ItemRef Name="Sand" ID="{7132724C-AC40-4B38-A64F-1706F868F9DC}"/>
+													</GroupingBehavior>
+													<GroupingBehavior>
+														<ItemRef Name="Pavement" ID="{7D0681DA-5F56-4D0A-B3A9-6F95109BB2CF}"/>
+													</GroupingBehavior>
+												</GroupingBehaviorList>
+												<GroupingList>
+													<Grouping>
+														<SwitchRef Name="Grate" ID="{85440923-43F3-43A0-8518-6DB269DAB755}"/>
+														<ItemList>
+															<ItemRef Name="Metal" ID="{F6A9C91A-12C1-40C6-A504-DFED0CA49F8C}"/>
+														</ItemList>
+													</Grouping>
+													<Grouping>
+														<SwitchRef Name="Concrete" ID="{C0FA0C49-4304-4528-917A-93B000661DF5}"/>
+														<ItemList>
+															<ItemRef Name="Pavement" ID="{7D0681DA-5F56-4D0A-B3A9-6F95109BB2CF}"/>
+														</ItemList>
+													</Grouping>
+													<Grouping>
+														<SwitchRef Name="Gravel" ID="{A0202C6C-3C9D-4AD1-AE76-4FBFA8B9FFB2}"/>
+														<ItemList>
+															<ItemRef Name="Ground" ID="{1960C21A-A1E4-43FD-A03B-604D84455F04}"/>
+														</ItemList>
+													</Grouping>
+													<Grouping>
+														<SwitchRef Name="Metal" ID="{8188F9CD-F48B-4068-AF12-18D261B0894A}"/>
+														<ItemList>
+															<ItemRef Name="Metal" ID="{F6A9C91A-12C1-40C6-A504-DFED0CA49F8C}"/>
+														</ItemList>
+													</Grouping>
+													<Grouping>
+														<SwitchRef Name="Wood" ID="{41B53FF4-EE0C-4A37-B671-BE5EBB56DC06}"/>
+														<ItemList>
+															<ItemRef Name="Wood" ID="{D5F45D0D-1A8F-4BB7-AAFA-DBAB253E4DFB}"/>
+														</ItemList>
+													</Grouping>
+													<Grouping>
+														<SwitchRef Name="Rock" ID="{2005F3FA-5210-4BF9-8CBE-BBBDBE7C1D19}"/>
+														<ItemList>
+															<ItemRef Name="Stones" ID="{CC77E935-BBB8-40A1-9D2D-5B2A5CE8FD26}"/>
+														</ItemList>
+													</Grouping>
+												</GroupingList>
+											</GroupingInfo>
+										</SwitchContainer>
+									</ChildrenList>
+								</Folder>
 								<Folder Name="Ambiances" ID="{62471B38-E583-4A2E-8AA9-1AA305102562}" ShortID="89208906"/>
 								<Folder Name="Player" ID="{F4EE13BC-D1B9-4B2E-B691-9E4DAF1712C9}" ShortID="965094282"/>
 								<Folder Name="Objects" ID="{FFCA0A85-A667-422E-8346-EAC34DEB24E1}" ShortID="808113839"/>

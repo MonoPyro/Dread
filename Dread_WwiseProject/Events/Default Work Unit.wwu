@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" SchemaVersion="133">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Movements" ID="{0279768D-5F4C-4E64-B8EB-03FB4913305C}" ShortID="370145797">
+					<ChildrenList>
+						<Event Name="Event_Play_Switch_Footsteps" ID="{A0C8238B-7D39-4F44-997E-2A2B2CDB0178}">
+							<ChildrenList>
+								<Action Name="" ID="{CC6113C7-39FB-452A-B764-9D5A44314E6B}" ShortID="137201589">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Switch_Footsteps" ID="{972514D3-ED5D-4EE9-8461-C5C81DEE6980}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

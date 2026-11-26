@@ -1,0 +1,516 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1355168291",
+    "Type": "User",
+    "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
+    "Language": "SFX",
+    "Hash": "{F3C4F66D-1863-0735-0FD5-CC8A568171CB}",
+    "ObjectPath": "Init",
+    "ShortName": "Init",
+    "Path": "Init.bnk",
+    "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "2995775460",
+       "Name": "Room_Small",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Small",
+       "GUID": "{577F1466-A63B-47F7-98BD-C56E433F8B5D}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ],
+     "AudioDevices": [
+      {
+       "Id": "2317455096",
+       "Name": "No_Output",
+       "ObjectPath": "\\Devices\\Default Work Unit\\No_Output",
+       "GUID": "{BED69784-FAE7-4724-8E95-E203A7E73472}",
+       "LibName": "No Output",
+       "LibId": "11862023"
+      },
+      {
+       "Id": "3859886410",
+       "Name": "System",
+       "ObjectPath": "\\Devices\\Default Work Unit\\System",
+       "GUID": "{67AF5A1D-D426-4948-AC1A-70A991CD0A44}",
+       "LibName": "System",
+       "LibId": "11403271"
+      }
+     ]
+    },
+    "Busses": [
+     {
+      "Id": "393239870",
+      "Name": "SFX",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\SFX",
+      "GUID": "{21A789BF-F160-4B67-893D-AE3EE5FA3205}"
+     },
+     {
+      "Id": "1117531639",
+      "Name": "Amb",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\Amb",
+      "GUID": "{09702DDE-86A7-4A82-ADC8-06783B5C7311}"
+     },
+     {
+      "Id": "1551306167",
+      "Name": "UI",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\UI",
+      "GUID": "{53F09C53-D139-4631-8F34-E8279326F34E}"
+     },
+     {
+      "Id": "2246998526",
+      "Name": "Main Audio Bus",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus",
+      "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     },
+     {
+      "Id": "3991942870",
+      "Name": "Music",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\Music",
+      "GUID": "{1905BFEE-62C8-4811-BB12-FD8281F7F756}"
+     }
+    ],
+    "AuxBusses": [
+     {
+      "Id": "872599329",
+      "Name": "Aux_Reverb_Stairs",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\Aux_Reverb_Stairs",
+      "GUID": "{5EB25144-7D90-481A-AD75-41835B3157A4}"
+     },
+     {
+      "Id": "3145795002",
+      "Name": "Aux_Reverb_Room",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\Aux_Reverb_Room",
+      "GUID": "{F5F4BE40-6028-4088-8A06-B07C0DE717F2}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2995775460"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "3569439137",
+      "Name": "Aux_Reverb_Tunnel",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\Aux_Reverb_Tunnel",
+      "GUID": "{00A91E06-2814-4667-AE4A-4F4BDD9353B2}"
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "121262905",
+      "Name": "Player_Stress",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\Player_Stress",
+      "GUID": "{EB82C617-4233-4291-8C27-27E05EF9F389}"
+     },
+     {
+      "Id": "238739503",
+      "Name": "Impact_Velocity",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\Impact_Velocity",
+      "GUID": "{E618445F-5263-4CE9-ABD6-5A4225008BBF}"
+     },
+     {
+      "Id": "411515110",
+      "Name": "Light_Flicker",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\Light_Flicker",
+      "GUID": "{1CF9B1DD-0A94-4E74-B2DA-5A6CEEB86CB3}"
+     },
+     {
+      "Id": "547200463",
+      "Name": "Rotation_Speed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\Rotation_Speed",
+      "GUID": "{7323F7DE-2B95-4374-B891-1C5E98DFE90C}"
+     },
+     {
+      "Id": "1062779386",
+      "Name": "Player_Speed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\Player_Speed",
+      "GUID": "{54F2FB37-240A-4C99-A3BA-D6250E3D6ECA}"
+     },
+     {
+      "Id": "1571361561",
+      "Name": "Tension",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\Tension",
+      "GUID": "{517EF90C-8953-474A-9A32-01824046A723}"
+     },
+     {
+      "Id": "2093081543",
+      "Name": "Power_Level",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\Power_Level",
+      "GUID": "{3B7083B3-8B64-4397-9D04-3E6834CDE615}"
+     },
+     {
+      "Id": "3500930664",
+      "Name": "Distance_To_Surface",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\Distance_To_Surface",
+      "GUID": "{F59B6036-D925-4D7F-BB6A-1B26EA1C5379}"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "500583147",
+      "Name": "Group_Zone",
+      "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Zone",
+      "GUID": "{98FF19C8-EE4D-4AA7-BA0F-3A4878966EF1}",
+      "States": [
+       {
+        "Id": "140602250",
+        "Name": "EngineRoom",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Zone\\EngineRoom",
+        "GUID": "{D00620DD-9274-4E9A-B05F-AF19916D08CA}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Zone\\None",
+        "GUID": "{E93DBE70-2784-476B-BB22-D5B19C49738B}"
+       },
+       {
+        "Id": "1289942167",
+        "Name": "Stairs",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Zone\\Stairs",
+        "GUID": "{037ABE0A-1D5D-43E9-9F0E-487030B0F681}"
+       },
+       {
+        "Id": "1834394558",
+        "Name": "Surface",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Zone\\Surface",
+        "GUID": "{8097F40F-6F8C-4802-985A-BA16A7190EE7}"
+       },
+       {
+        "Id": "3059984139",
+        "Name": "Tunnel",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Zone\\Tunnel",
+        "GUID": "{54CEE670-B588-439E-BDA8-046CEEE3F3CA}"
+       }
+      ]
+     },
+     {
+      "Id": "1576715044",
+      "Name": "Group_Power",
+      "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Power",
+      "GUID": "{559EE89C-C1C4-4B76-AF6C-49947BF41F29}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Power\\None",
+        "GUID": "{6888701C-56FE-49EF-9CBA-87A504048723}"
+       },
+       {
+        "Id": "930712164",
+        "Name": "Off",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Power\\Off",
+        "GUID": "{87427648-A08F-4364-BFCF-6AAD43293A4B}"
+       },
+       {
+        "Id": "1651971902",
+        "Name": "On",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Power\\On",
+        "GUID": "{A1334126-A87C-424A-8430-889AA5D9E720}"
+       }
+      ]
+     },
+     {
+      "Id": "2098676259",
+      "Name": "Group_Game",
+      "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Game",
+      "GUID": "{BB68687B-E2E8-430A-85BD-F8B9C9497962}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Game\\None",
+        "GUID": "{A6AA318E-3F37-4818-99B7-3108742A9C5F}"
+       },
+       {
+        "Id": "1838596016",
+        "Name": "Cinematic",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Game\\Cinematic",
+        "GUID": "{8EB12AAA-08B9-4A69-B7A6-A6E0F3E273FA}"
+       },
+       {
+        "Id": "1852808225",
+        "Name": "Playing",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Game\\Playing",
+        "GUID": "{0994013B-561B-48CC-B6AA-8B263F4563BB}"
+       },
+       {
+        "Id": "3092587493",
+        "Name": "Pause",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Game\\Pause",
+        "GUID": "{D7694710-EA62-4EE3-B506-B31590E261DF}"
+       }
+      ]
+     },
+     {
+      "Id": "2170586670",
+      "Name": "Group_Player",
+      "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Player",
+      "GUID": "{3ECE0BFE-98CA-4214-B146-14045D30495A}",
+      "States": [
+       {
+        "Id": "337304483",
+        "Name": "Inspection",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Player\\Inspection",
+        "GUID": "{47D047CE-2E58-40AC-869E-EBD1564DC797}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Player\\None",
+        "GUID": "{A29CB70B-AEEA-4F99-8162-147CA5855D96}"
+       },
+       {
+        "Id": "2582085496",
+        "Name": "Exploration",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Player\\Exploration",
+        "GUID": "{94CD2A11-9F56-41DD-8026-312A22FFA871}"
+       }
+      ]
+     },
+     {
+      "Id": "2514836585",
+      "Name": "Group_Puzzle",
+      "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Puzzle",
+      "GUID": "{0222BB26-D3AA-4FDD-8A5C-FD4C523C3430}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Puzzle\\None",
+        "GUID": "{6C453BED-C5C6-4452-9169-8CB7B9DB9CAD}"
+       },
+       {
+        "Id": "1874288895",
+        "Name": "Idle",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Puzzle\\Idle",
+        "GUID": "{E5BFF8D1-B5CC-45A4-BBE7-1C4FBB92D6C3}"
+       },
+       {
+        "Id": "4072605218",
+        "Name": "Clue",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Puzzle\\Clue",
+        "GUID": "{02E9C735-E289-4D15-86A6-91812960B244}"
+       },
+       {
+        "Id": "4249573878",
+        "Name": "Solved",
+        "ObjectPath": "\\States\\Default Work Unit\\Dread\\Group_Puzzle\\Solved",
+        "GUID": "{5D0012B0-299A-4523-89DA-E651BDB83F58}"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "310279762",
+      "Name": "Group_Surface",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface",
+      "GUID": "{79D13E0C-A014-422D-B1FD-80A94D43BD72}",
+      "Switches": [
+       {
+        "Id": "841620460",
+        "Name": "Concrete",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Concrete",
+        "GUID": "{C0FA0C49-4304-4528-917A-93B000661DF5}"
+       },
+       {
+        "Id": "2058049674",
+        "Name": "Wood",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Wood",
+        "GUID": "{41B53FF4-EE0C-4A37-B671-BE5EBB56DC06}"
+       },
+       {
+        "Id": "2144363834",
+        "Name": "Rock",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Rock",
+        "GUID": "{2005F3FA-5210-4BF9-8CBE-BBBDBE7C1D19}"
+       },
+       {
+        "Id": "2185786256",
+        "Name": "Gravel",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Gravel",
+        "GUID": "{A0202C6C-3C9D-4AD1-AE76-4FBFA8B9FFB2}"
+       },
+       {
+        "Id": "2473969246",
+        "Name": "Metal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Metal",
+        "GUID": "{8188F9CD-F48B-4068-AF12-18D261B0894A}"
+       },
+       {
+        "Id": "2654748154",
+        "Name": "Water",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Water",
+        "GUID": "{7C458490-C40A-4137-A66F-4CF5A003D2DD}"
+       },
+       {
+        "Id": "4164757166",
+        "Name": "Grate",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Surface\\Grate",
+        "GUID": "{85440923-43F3-43A0-8518-6DB269DAB755}"
+       }
+      ]
+     },
+     {
+      "Id": "891047124",
+      "Name": "Group_Item",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Item",
+      "GUID": "{5644B0F5-8961-42FC-AA91-6FB661227A5C}",
+      "Switches": [
+       {
+        "Id": "1183067778",
+        "Name": "Key",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Item\\Key",
+        "GUID": "{793E50E6-C101-4263-96AC-14FD8E18820F}"
+       },
+       {
+        "Id": "2829290782",
+        "Name": "Fuse",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Item\\Fuse",
+        "GUID": "{28A504A8-4920-4712-B0E4-4A30493D815E}"
+       },
+       {
+        "Id": "4189504227",
+        "Name": "Card",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Item\\Card",
+        "GUID": "{E88EE1A2-F605-4C53-80AE-EDBFCC580FB8}"
+       }
+      ]
+     },
+     {
+      "Id": "2854776295",
+      "Name": "Group_Lever",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Lever",
+      "GUID": "{26419EE3-7130-4FF3-BA19-885003D8275B}",
+      "Switches": [
+       {
+        "Id": "1758001241",
+        "Name": "Push",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Lever\\Push",
+        "GUID": "{45040490-4FAB-4136-9BDE-5AC787666443}"
+       },
+       {
+        "Id": "1908999728",
+        "Name": "Pull",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Lever\\Pull",
+        "GUID": "{BE87517E-6A58-4AFC-970A-12E9DA620E0B}"
+       }
+      ]
+     },
+     {
+      "Id": "3270098649",
+      "Name": "Group_Door",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Door",
+      "GUID": "{6823FD4D-D9BB-4362-9FE9-FFCFA8A840BA}",
+      "Switches": [
+       {
+        "Id": "139048960",
+        "Name": "Grille",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Door\\Grille",
+        "GUID": "{AC94EEF8-F18F-461D-92D8-25FEEBE680AC}"
+       },
+       {
+        "Id": "1879568873",
+        "Name": "Hatch",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Door\\Hatch",
+        "GUID": "{0970FD75-50BF-4BF5-BD31-0EFEB0C233CD}"
+       },
+       {
+        "Id": "3686556480",
+        "Name": "Slide",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Door\\Slide",
+        "GUID": "{4D1DC7EE-C45C-4676-8CEA-15A86CDD52E8}"
+       },
+       {
+        "Id": "3880502100",
+        "Name": "Hydraulic",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Door\\Hydraulic",
+        "GUID": "{DBD0D097-3340-4FD4-96BE-EBC06959E033}"
+       }
+      ]
+     },
+     {
+      "Id": "3735907870",
+      "Name": "Group_Clue",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Clue",
+      "GUID": "{EEC0D518-A198-437B-B9A0-D657E2BCE1C3}",
+      "Switches": [
+       {
+        "Id": "3225790883",
+        "Name": "Tool",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Clue\\Tool",
+        "GUID": "{444DAF84-4767-490F-9E74-6EA82C13552A}"
+       },
+       {
+        "Id": "3552940378",
+        "Name": "Code",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Clue\\Code",
+        "GUID": "{2BE746B2-0E27-4139-B598-0737444E2BBC}"
+       },
+       {
+        "Id": "3727600945",
+        "Name": "Visual",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Clue\\Visual",
+        "GUID": "{678E6D66-5FAB-44ED-B0B3-CF0ADE7DB164}"
+       }
+      ]
+     },
+     {
+      "Id": "4118051414",
+      "Name": "Group_Material",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Material",
+      "GUID": "{7D7D668A-AB69-4819-9D32-7BD7E6C8370C}",
+      "Switches": [
+       {
+        "Id": "1216965916",
+        "Name": "Stone",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Material\\Stone",
+        "GUID": "{151D08F8-E216-42CC-86E9-DF4B3E8D3F27}"
+       },
+       {
+        "Id": "2058049674",
+        "Name": "Wood",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Material\\Wood",
+        "GUID": "{02DCF7FD-AF14-4A69-9588-E8CC38D9EA4D}"
+       },
+       {
+        "Id": "2449969375",
+        "Name": "Glass",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Material\\Glass",
+        "GUID": "{DB399F18-50E3-4BDD-8AF8-2FDDAA44C0A0}"
+       },
+       {
+        "Id": "2473969246",
+        "Name": "Metal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Material\\Metal",
+        "GUID": "{5D6F5504-C3DD-439B-A273-0FA7251B770D}"
+       },
+       {
+        "Id": "2654748154",
+        "Name": "Water",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Material\\Water",
+        "GUID": "{A57DC26D-C8FD-4209-A8FE-2C2D39392055}"
+       },
+       {
+        "Id": "3126687001",
+        "Name": "Paper",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Dread\\Group_Material\\Paper",
+        "GUID": "{0B8FE075-808C-4308-95E7-185DF9218872}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{BAA8D36F-0BA1-5136-EDB5-DAE2C31817D5}"
+ }
+}
