@@ -1,0 +1,91 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2190583390",
+    "Type": "User",
+    "GUID": "{C0CFCB9F-2F39-4E71-95C2-67FBD94E4C4F}",
+    "Language": "SFX",
+    "Hash": "{05D57239-EEB0-B992-DAC8-48571ED2ACCE}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Doors\\S_Doors",
+    "ShortName": "S_Doors",
+    "Path": "S_Doors.bnk",
+    "Media": [
+     {
+      "Id": "62573760",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "closing-metal-door.wav",
+      "CachePath": "53/{5343B4AA-C1D8-338C-04DE-7374FA3EA701}.wem"
+     },
+     {
+      "Id": "137933492",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "locked-metal-door.wav",
+      "CachePath": "0C/{0C42B4A5-BEF7-8CFA-A3D5-A436D3496E2D}.wem"
+     },
+     {
+      "Id": "551389840",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "opening-metal-door.wav",
+      "CachePath": "ED/{ED313F4A-55A5-7AD9-251E-5ECA169B0DF1}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3551009835",
+      "Name": "Event_Play_closing_metal_door",
+      "ObjectPath": "\\Events\\Default Work Unit\\Doors\\Event_Play_closing_metal_door",
+      "GUID": "{017798DB-91BF-46E2-A3A4-AC9D64B8246A}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.6026666",
+      "DurationMax": "2.6026666",
+      "MediaRefs": [
+       {
+        "Id": "62573760"
+       }
+      ]
+     },
+     {
+      "Id": "1116678808",
+      "Name": "Event_Play_locked_metal_door",
+      "ObjectPath": "\\Events\\Default Work Unit\\Doors\\Event_Play_locked_metal_door",
+      "GUID": "{5C04903C-4FE9-4FD0-8482-09C63BE4D94C}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.5733334",
+      "DurationMax": "1.5733334",
+      "MediaRefs": [
+       {
+        "Id": "137933492"
+       }
+      ]
+     },
+     {
+      "Id": "3890676836",
+      "Name": "Event_Play_opening_metal_door",
+      "ObjectPath": "\\Events\\Default Work Unit\\Doors\\Event_Play_opening_metal_door",
+      "GUID": "{B5E92F8A-500B-4989-8648-AB2F66A04778}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.6026666",
+      "DurationMax": "2.6026666",
+      "MediaRefs": [
+       {
+        "Id": "551389840"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{25E82305-41C2-9BF9-F309-00AD65D4E6FD}"
+ }
+}

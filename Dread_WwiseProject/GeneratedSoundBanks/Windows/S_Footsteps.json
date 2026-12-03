@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{04E96C6A-7B05-4F23-BFAB-A6201CDAA6B8}",
     "Language": "SFX",
-    "Hash": "{011BD0C1-5FE1-1E5F-2F8D-F8384F691D43}",
+    "Hash": "{45B62117-F3FD-1491-5E21-265AC1EB9D3C}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Movements\\S_Footsteps",
     "ShortName": "S_Footsteps",
     "Path": "S_Footsteps.bnk",
@@ -257,14 +257,6 @@
       "DurationType": "OneShot",
       "DurationMin": "0.45",
       "DurationMax": "0.625",
-      "AuxBusRefs": [
-       {
-        "Id": "3145795002",
-        "Name": "Aux_Reverb_Room",
-        "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\Aux_Reverb_Room",
-        "GUID": "{F5F4BE40-6028-4088-8A06-B07C0DE717F2}"
-       }
-      ],
       "SwitchContainers": [
        {
         "SwitchValue": {
@@ -489,6 +481,6 @@
     ]
    }
   ],
-  "FileHash": "{4E836C39-922B-4B52-B819-B3B3F37865D5}"
+  "FileHash": "{EB0D7344-7700-E2D3-7051-1E7F686D4B57}"
  }
 }

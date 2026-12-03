@@ -10,17 +10,33 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{F3C4F66D-1863-0735-0FD5-CC8A568171CB}",
+    "Hash": "{9E8B4C74-C823-B6D4-0B31-725C849EEF20}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
      "ShareSets": [
       {
+       "Id": "2791153688",
+       "Name": "Hall_Small",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Halls\\Hall_Small",
+       "GUID": "{D65B5F04-B83B-412C-9434-34A13A477E24}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
        "Id": "2995775460",
        "Name": "Room_Small",
        "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Small",
        "GUID": "{577F1466-A63B-47F7-98BD-C56E433F8B5D}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "3451596814",
+       "Name": "Hall_Medium",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Halls\\Hall_Medium",
+       "GUID": "{50286348-176A-4235-9E4C-CA5F73D87818}",
        "LibName": "Wwise RoomVerb",
        "LibId": "7733251"
       }
@@ -81,7 +97,14 @@
       "Id": "872599329",
       "Name": "Aux_Reverb_Stairs",
       "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\Aux_Reverb_Stairs",
-      "GUID": "{5EB25144-7D90-481A-AD75-41835B3157A4}"
+      "GUID": "{5EB25144-7D90-481A-AD75-41835B3157A4}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3451596814"
+        }
+       ]
+      }
      },
      {
       "Id": "3145795002",
@@ -100,7 +123,14 @@
       "Id": "3569439137",
       "Name": "Aux_Reverb_Tunnel",
       "ObjectPath": "\\Busses\\Default Work Unit\\Dread\\Main Audio Bus\\Aux_Reverb_Tunnel",
-      "GUID": "{00A91E06-2814-4667-AE4A-4F4BDD9353B2}"
+      "GUID": "{00A91E06-2814-4667-AE4A-4F4BDD9353B2}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2791153688"
+        }
+       ]
+      }
      }
     ],
     "GameParameters": [
@@ -511,6 +541,6 @@
     ]
    }
   ],
-  "FileHash": "{BAA8D36F-0BA1-5136-EDB5-DAE2C31817D5}"
+  "FileHash": "{E27F37C6-7F4F-4C1F-D8DA-ECEF3D07E5D7}"
  }
 }

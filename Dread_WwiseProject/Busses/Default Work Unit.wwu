@@ -16,7 +16,19 @@
 								<Bus Name="Amb" ID="{09702DDE-86A7-4A82-ADC8-06783B5C7311}"/>
 								<Bus Name="Music" ID="{1905BFEE-62C8-4811-BB12-FD8281F7F756}"/>
 								<Bus Name="UI" ID="{53F09C53-D139-4631-8F34-E8279326F34E}"/>
-								<AuxBus Name="Aux_Reverb_Tunnel" ID="{00A91E06-2814-4667-AE4A-4F4BDD9353B2}"/>
+								<AuxBus Name="Aux_Reverb_Tunnel" ID="{00A91E06-2814-4667-AE4A-4F4BDD9353B2}">
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<EffectSlot Name="" ID="{CBAF3D3A-3314-4C5C-BFA5-441F1EFE9548}" ShortID="1002422218">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<ObjectRef Name="Hall_Small" ID="{D65B5F04-B83B-412C-9434-34A13A477E24}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</ObjectList>
+									</ObjectLists>
+								</AuxBus>
 								<AuxBus Name="Aux_Reverb_Room" ID="{F5F4BE40-6028-4088-8A06-B07C0DE717F2}">
 									<ObjectLists>
 										<ObjectList Name="Effects">
@@ -30,7 +42,19 @@
 										</ObjectList>
 									</ObjectLists>
 								</AuxBus>
-								<AuxBus Name="Aux_Reverb_Stairs" ID="{5EB25144-7D90-481A-AD75-41835B3157A4}"/>
+								<AuxBus Name="Aux_Reverb_Stairs" ID="{5EB25144-7D90-481A-AD75-41835B3157A4}">
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<EffectSlot Name="" ID="{291F9840-6A2C-4BCE-B581-334249501FD6}" ShortID="529296185">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<ObjectRef Name="Hall_Medium" ID="{50286348-176A-4235-9E4C-CA5F73D87818}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</ObjectList>
+									</ObjectLists>
+								</AuxBus>
 							</ChildrenList>
 						</Bus>
 					</ChildrenList>

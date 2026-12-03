@@ -36,6 +36,19 @@
 						</SoundBank>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Doors" ID="{171F7F09-609C-4CA4-875C-219AE8B24176}" ShortID="730848696">
+					<ChildrenList>
+						<SoundBank Name="S_Doors" ID="{C0CFCB9F-2F39-4E71-95C2-67FBD94E4C4F}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Event_Play_closing_metal_door" ID="{017798DB-91BF-46E2-A3A4-AC9D64B8246A}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+								<ObjectRef Name="Event_Play_opening_metal_door" ID="{B5E92F8A-500B-4989-8648-AB2F66A04778}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+								<ObjectRef Name="Event_Play_locked_metal_door" ID="{5C04903C-4FE9-4FD0-8482-09C63BE4D94C}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundBanks>

@@ -19,11 +19,12 @@
 									<ChildrenList>
 										<SwitchContainer Name="Switch_Footsteps" ID="{972514D3-ED5D-4EE9-8461-C5C81DEE6980}" ShortID="264996152">
 											<PropertyList>
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
 												<Property Name="OverridePositioning" Type="bool" Value="True"/>
-												<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-10</Value>
+														<Value>-20</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -955,6 +956,10 @@
 								<Folder Name="Player" ID="{F4EE13BC-D1B9-4B2E-B691-9E4DAF1712C9}" ShortID="965094282">
 									<ChildrenList>
 										<Sound Name="Flashlight" ID="{6A46AB79-4E08-4951-9F76-0A8228EE665C}" ShortID="945904717">
+											<PropertyList>
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -1032,7 +1037,103 @@
 										</Sound>
 									</ChildrenList>
 								</Folder>
-								<Folder Name="Doors" ID="{11E5B129-AF89-4708-A803-FF439EBC1B8E}" ShortID="699438569"/>
+								<Folder Name="Doors" ID="{11E5B129-AF89-4708-A803-FF439EBC1B8E}" ShortID="699438569">
+									<ChildrenList>
+										<Sound Name="closing-metal-door" ID="{33254BF4-AD8F-450D-B73D-A54DF01F95DE}" ShortID="903585851">
+											<PropertyList>
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="closing-metal-door" ID="{33C99168-1D0A-4F9F-BA5B-7DA856086AE0}">
+													<Language>SFX</Language>
+													<AudioFile>closing-metal-door.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="62573760"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="closing-metal-door" ID="{33C99168-1D0A-4F9F-BA5B-7DA856086AE0}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="locked-metal-door" ID="{07AFB124-0224-439B-91D9-EC5458C8314E}" ShortID="480008247">
+											<PropertyList>
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="locked-metal-door" ID="{DD583ED2-AAC4-4E6F-8473-B699EA738006}">
+													<Language>SFX</Language>
+													<AudioFile>locked-metal-door.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="137933492"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="locked-metal-door" ID="{DD583ED2-AAC4-4E6F-8473-B699EA738006}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="opening-metal-door" ID="{050FFD7B-2028-4FF2-92A6-6F7AFC773DE9}" ShortID="614020071">
+											<PropertyList>
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="opening-metal-door" ID="{BDEA4723-8855-4A06-8D22-2E46834C8C83}">
+													<Language>SFX</Language>
+													<AudioFile>opening-metal-door.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="551389840"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="opening-metal-door" ID="{BDEA4723-8855-4A06-8D22-2E46834C8C83}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
 								<Folder Name="Puzzles" ID="{46AB3EA1-BCBB-4DFD-95B7-E0FA98635367}" ShortID="46589963"/>
 								<Folder Name="Environment" ID="{F4402251-65D6-46B0-A379-8D2D5E24E1FB}" ShortID="764724132"/>
 								<Folder Name="Stairs&amp;Surface" ID="{043A0875-814D-4BBF-992F-BA94BF4375DC}" ShortID="967671679"/>

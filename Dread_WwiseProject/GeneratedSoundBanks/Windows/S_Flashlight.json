@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C0BE8FB6-69D6-495C-8E63-DFE40CD631F6}",
     "Language": "SFX",
-    "Hash": "{9FE12921-EE25-1FF3-7D82-091A105B7320}",
+    "Hash": "{257961FB-6243-FCDA-6EC1-359F47961D0B}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Player\\S_Flashlight",
     "ShortName": "S_Flashlight",
     "Path": "S_Flashlight.bnk",
@@ -42,6 +42,6 @@
     ]
    }
   ],
-  "FileHash": "{8F3997FF-288F-46FC-112A-DE691B8D3098}"
+  "FileHash": "{E0A26666-2FBB-4A03-AE1B-DDC53E65D0C6}"
  }
 }

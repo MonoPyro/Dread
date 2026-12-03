@@ -1,6 +1,6 @@
 Event	ID	Name			Wwise Object Path	Notes
-	943668193	Event_Play_FlashLight			\Default Work Unit\Player\Event_Play_FlashLight	
+	943668193	Event_Play_Flashlight			\Default Work Unit\Player\Event_Play_Flashlight	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
-	920152561	FlashLight	.cache\9E\{9E5E5DFA-E577-4C21-0A7D-D5833668FA88}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Player\FlashLight		60000
+	920152561	Flashlight	.cache\9E\{9E5E5DFA-E577-4C21-0A7D-D5833668FA88}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Player\Flashlight		60000
 

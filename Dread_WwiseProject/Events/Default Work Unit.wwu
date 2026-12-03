@@ -48,6 +48,43 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Doors" ID="{7076D3E5-005D-467C-9284-FD9DD6060A66}" ShortID="771332009">
+					<ChildrenList>
+						<Event Name="Event_Play_locked_metal_door" ID="{5C04903C-4FE9-4FD0-8482-09C63BE4D94C}">
+							<ChildrenList>
+								<Action Name="" ID="{00899486-5D57-411F-B673-6D2DC9C91A3C}" ShortID="997675280">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="locked-metal-door" ID="{07AFB124-0224-439B-91D9-EC5458C8314E}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Event_Play_opening_metal_door" ID="{B5E92F8A-500B-4989-8648-AB2F66A04778}">
+							<ChildrenList>
+								<Action Name="" ID="{4C1CDB94-FA18-43F6-8EC6-1591E3206D06}" ShortID="842019016">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="opening-metal-door" ID="{050FFD7B-2028-4FF2-92A6-6F7AFC773DE9}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Event_Play_closing_metal_door" ID="{017798DB-91BF-46E2-A3A4-AC9D64B8246A}">
+							<ChildrenList>
+								<Action Name="" ID="{86CE90AF-05A5-41F4-8008-C99197BB55E7}" ShortID="951036087">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="closing-metal-door" ID="{33254BF4-AD8F-450D-B73D-A54DF01F95DE}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

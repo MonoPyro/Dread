@@ -1,0 +1,10 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1116678808	Event_Play_locked_metal_door			\Default Work Unit\Doors\Event_Play_locked_metal_door	
+	3551009835	Event_Play_closing_metal_door			\Default Work Unit\Doors\Event_Play_closing_metal_door	
+	3890676836	Event_Play_opening_metal_door			\Default Work Unit\Doors\Event_Play_opening_metal_door	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	62573760	closing-metal-door	.cache\53\{5343B4AA-C1D8-338C-04DE-7374FA3EA701}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Doors\closing-metal-door		249952
+	137933492	locked-metal-door	.cache\0C\{0C42B4A5-BEF7-8CFA-A3D5-A436D3496E2D}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Doors\locked-metal-door		151136
+	551389840	opening-metal-door	.cache\ED\{ED313F4A-55A5-7AD9-251E-5ECA169B0DF1}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Doors\opening-metal-door		249952
+
