@@ -10,11 +10,19 @@
     "Type": "User",
     "GUID": "{04E96C6A-7B05-4F23-BFAB-A6201CDAA6B8}",
     "Language": "SFX",
-    "Hash": "{45B62117-F3FD-1491-5E21-265AC1EB9D3C}",
+    "Hash": "{1AB845A4-25B2-AB15-D624-CB672E29BFEB}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Movements\\S_Footsteps",
     "ShortName": "S_Footsteps",
     "Path": "S_Footsteps.bnk",
     "Media": [
+     {
+      "Id": "19318317",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FootstepWater_001.wav",
+      "CachePath": "D2/{D220A06C-921C-6261-9F6A-19912A091FB7}.wem"
+     },
      {
       "Id": "20175429",
       "Language": "SFX",
@@ -30,14 +38,6 @@
       "Location": "Memory",
       "ShortName": "FTSP_Ground_Mono_04.wav",
       "CachePath": "4A/{4ACF93C2-DD2A-FB0A-4DAD-F0EF45E7B16C}.wem"
-     },
-     {
-      "Id": "51595707",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_02.wav",
-      "CachePath": "98/{98D6A037-14AF-617C-9B70-D21C29546A92}.wem"
      },
      {
       "Id": "53527193",
@@ -64,6 +64,14 @@
       "CachePath": "43/{4313C98E-B77C-21A3-3900-355580168715}.wem"
      },
      {
+      "Id": "224376059",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Footstep_Wood_Boots_Walk_3.WAV",
+      "CachePath": "F9/{F967EABF-4DB7-19EF-3AF5-45C01F4D6EAA}.wem"
+     },
+     {
       "Id": "227341021",
       "Language": "SFX",
       "Streaming": "false",
@@ -88,6 +96,14 @@
       "CachePath": "79/{7964BA69-A4E3-AA3A-2BA3-90F0D9020014}.wem"
      },
      {
+      "Id": "321019232",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Footstep_Wood_Boots_Walk_1.WAV",
+      "CachePath": "86/{86B23845-EE78-EFEA-3859-FD3E54755CFD}.wem"
+     },
+     {
       "Id": "321999438",
       "Language": "SFX",
       "Streaming": "false",
@@ -96,12 +112,12 @@
       "CachePath": "7B/{7B58CF93-D8FA-150F-84F7-4F9CAE8EF12E}.wem"
      },
      {
-      "Id": "347476850",
+      "Id": "340257711",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
-      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_04.wav",
-      "CachePath": "C1/{C139AF69-82E3-FAB6-9443-ECB29948C00A}.wem"
+      "ShortName": "Footstep_Wood_Boots_Walk_6.WAV",
+      "CachePath": "43/{43F493A1-862F-C65E-A9CC-C2971C8892BD}.wem"
      },
      {
       "Id": "381268658",
@@ -120,12 +136,28 @@
       "CachePath": "D3/{D3B4B4F5-FB71-8CCC-66E8-8E769CB9094C}.wem"
      },
      {
+      "Id": "422690062",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Footstep_Wood_Boots_Walk_2.WAV",
+      "CachePath": "03/{03F554D9-A497-9EF3-FA15-8447D2075B26}.wem"
+     },
+     {
       "Id": "435192078",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "FTSP_Stones_Mono_01.wav",
       "CachePath": "51/{51DC5F06-B67D-FF37-C16A-CDDB2E95A12F}.wem"
+     },
+     {
+      "Id": "511535012",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Footstep_Wood_Boots_Walk_4.WAV",
+      "CachePath": "E3/{E3372739-D474-B5C4-234E-689C7157F74A}.wem"
      },
      {
       "Id": "524133797",
@@ -168,14 +200,6 @@
       "CachePath": "FB/{FB2DB6D5-17D0-24E1-3B1D-AAE7C0E952C6}.wem"
      },
      {
-      "Id": "595859147",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_06.wav",
-      "CachePath": "68/{683CF4D9-BA62-4A51-EF59-6DC6D9894B84}.wem"
-     },
-     {
       "Id": "613888474",
       "Language": "SFX",
       "Streaming": "false",
@@ -190,14 +214,6 @@
       "Location": "Memory",
       "ShortName": "FTSP_Low_Metal_Mono_02.wav",
       "CachePath": "89/{89A124D6-2359-C0DC-639C-E31A388892FE}.wem"
-     },
-     {
-      "Id": "797678794",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_05.wav",
-      "CachePath": "F7/{F7E76C05-0B36-C113-9287-2776B00DCB49}.wem"
      },
      {
       "Id": "823778164",
@@ -216,12 +232,28 @@
       "CachePath": "4B/{4B8F7ECC-13B1-1778-7F81-04442125104B}.wem"
      },
      {
-      "Id": "889926420",
+      "Id": "856333236",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
-      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_03.wav",
-      "CachePath": "26/{26AF7702-48E9-A670-61E2-967DCAD11383}.wem"
+      "ShortName": "FootstepWater_004.wav",
+      "CachePath": "78/{787F1DBE-2DA8-08F3-27D5-F2FD3778451A}.wem"
+     },
+     {
+      "Id": "868687405",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Footstep_Wood_Boots_Walk_5.WAV",
+      "CachePath": "5F/{5FDCD07E-A533-6512-44B8-7C2AFC28DD24}.wem"
+     },
+     {
+      "Id": "884462893",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FootstepWater_003.wav",
+      "CachePath": "EC/{ECE9339A-644C-F6C5-1484-2A23A762037B}.wem"
      },
      {
       "Id": "938025142",
@@ -232,20 +264,36 @@
       "CachePath": "D2/{D2E0539F-AA94-784F-C0E7-4FA61E287DC7}.wem"
      },
      {
+      "Id": "969778917",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FootstepWater_005.wav",
+      "CachePath": "27/{275599AB-040C-3514-0EBB-B0E7195DE5A1}.wem"
+     },
+     {
+      "Id": "1011627512",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FootstepWater_002.wav",
+      "CachePath": "4C/{4C1980C1-9B82-7CA7-892D-DB7504061C8E}.wem"
+     },
+     {
+      "Id": "1027678775",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FootstepWater_006.wav",
+      "CachePath": "5C/{5C98D5CB-17DF-FC55-BF9B-9AD3919F8233}.wem"
+     },
+     {
       "Id": "1046324099",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "FTSP_Stones_Mono_06.wav",
       "CachePath": "45/{45148D22-C286-ABEC-688E-542171ECA6AF}.wem"
-     },
-     {
-      "Id": "1054407450",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "FTSP_Creaking_Wood_Floor_Mono_01.wav",
-      "CachePath": "93/{93E90590-EACC-B76F-A5DD-9D60F0BF3B27}.wem"
      }
     ],
     "Events": [
@@ -256,7 +304,7 @@
       "GUID": "{A0C8238B-7D39-4F44-997E-2A2B2CDB0178}",
       "DurationType": "OneShot",
       "DurationMin": "0.45",
-      "DurationMax": "0.625",
+      "DurationMax": "1.3575964",
       "SwitchContainers": [
        {
         "SwitchValue": {
@@ -344,6 +392,34 @@
         "SwitchValue": {
          "GroupType": "Switch",
          "GroupId": "310279762",
+         "Id": "2654748154",
+         "GUID": "{7C458490-C40A-4137-A66F-4CF5A003D2DD}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "19318317"
+         },
+         {
+          "Id": "856333236"
+         },
+         {
+          "Id": "884462893"
+         },
+         {
+          "Id": "969778917"
+         },
+         {
+          "Id": "1011627512"
+         },
+         {
+          "Id": "1027678775"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "310279762",
          "Id": "2473969246",
          "GUID": "{8188F9CD-F48B-4068-AF12-18D261B0894A}"
         },
@@ -377,22 +453,22 @@
         },
         "MediaRefs": [
          {
-          "Id": "51595707"
+          "Id": "224376059"
          },
          {
-          "Id": "347476850"
+          "Id": "321019232"
          },
          {
-          "Id": "595859147"
+          "Id": "340257711"
          },
          {
-          "Id": "797678794"
+          "Id": "422690062"
          },
          {
-          "Id": "889926420"
+          "Id": "511535012"
          },
          {
-          "Id": "1054407450"
+          "Id": "868687405"
          }
         ]
        },
@@ -481,6 +557,6 @@
     ]
    }
   ],
-  "FileHash": "{EB0D7344-7700-E2D3-7051-1E7F686D4B57}"
+  "FileHash": "{0690D527-72B4-5889-0420-9BFB6376DA35}"
  }
 }

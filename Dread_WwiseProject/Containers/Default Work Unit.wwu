@@ -47,6 +47,13 @@
 											</ReferenceList>
 											<ChildrenList>
 												<RandomSequenceContainer Name="Wood" ID="{D5F45D0D-1A8F-4BB7-AAFA-DBAB253E4DFB}" ShortID="503890472">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-5</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -56,7 +63,7 @@
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
-														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_01" ID="{61B4A7C8-6ED0-44B2-BDEF-6BEDC8CE60A4}" ShortID="112382838">
+														<Sound Name="Footstep_Wood_Boots_Walk_1" ID="{CD47A4EE-A5C4-48DD-AFCB-5ABE132B7327}" ShortID="424951705">
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -66,19 +73,19 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_01" ID="{A3EDB222-100A-4D91-982E-194D18CD6AC9}">
+																<AudioFileSource Name="Footstep_Wood_Boots_Walk_1" ID="{E651D911-0BAA-4CE8-A240-74EE870B3C39}">
 																	<Language>SFX</Language>
-																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_01.wav</AudioFile>
+																	<AudioFile>Footstep_Wood_Boots_Walk_1.WAV</AudioFile>
 																	<MediaIDList>
-																		<MediaID ID="1054407450"/>
+																		<MediaID ID="321019232"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
 															<ActiveSourceList>
-																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_01" ID="{A3EDB222-100A-4D91-982E-194D18CD6AC9}" Platform="Linked"/>
+																<ActiveSource Name="Footstep_Wood_Boots_Walk_1" ID="{E651D911-0BAA-4CE8-A240-74EE870B3C39}" Platform="Linked"/>
 															</ActiveSourceList>
 														</Sound>
-														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_02" ID="{25496629-F20D-4A0D-A331-F9B6386EB7EA}" ShortID="660782571">
+														<Sound Name="Footstep_Wood_Boots_Walk_2" ID="{BD6A2C55-D1A3-4E79-B818-987AF21B40C4}" ShortID="280921986">
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -88,19 +95,19 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_02" ID="{15CC28DB-C5B5-4B56-A640-803ED47E7A44}">
+																<AudioFileSource Name="Footstep_Wood_Boots_Walk_2" ID="{499948F7-4054-4CD7-B059-A90B305D4F44}">
 																	<Language>SFX</Language>
-																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_02.wav</AudioFile>
+																	<AudioFile>Footstep_Wood_Boots_Walk_2.WAV</AudioFile>
 																	<MediaIDList>
-																		<MediaID ID="51595707"/>
+																		<MediaID ID="422690062"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
 															<ActiveSourceList>
-																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_02" ID="{15CC28DB-C5B5-4B56-A640-803ED47E7A44}" Platform="Linked"/>
+																<ActiveSource Name="Footstep_Wood_Boots_Walk_2" ID="{499948F7-4054-4CD7-B059-A90B305D4F44}" Platform="Linked"/>
 															</ActiveSourceList>
 														</Sound>
-														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_03" ID="{CB12A5ED-3B03-484E-8BB7-6D79629C372E}" ShortID="680668888">
+														<Sound Name="Footstep_Wood_Boots_Walk_3" ID="{15F40D34-0B08-47B0-9063-3EC1473E1424}" ShortID="1016011274">
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -110,19 +117,19 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_03" ID="{2633AB08-EF7C-4918-8C1A-5C655CD1F7AE}">
+																<AudioFileSource Name="Footstep_Wood_Boots_Walk_3" ID="{7C8310B6-1605-41F9-AD98-0F8E0C26DFB0}">
 																	<Language>SFX</Language>
-																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_03.wav</AudioFile>
+																	<AudioFile>Footstep_Wood_Boots_Walk_3.WAV</AudioFile>
 																	<MediaIDList>
-																		<MediaID ID="889926420"/>
+																		<MediaID ID="224376059"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
 															<ActiveSourceList>
-																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_03" ID="{2633AB08-EF7C-4918-8C1A-5C655CD1F7AE}" Platform="Linked"/>
+																<ActiveSource Name="Footstep_Wood_Boots_Walk_3" ID="{7C8310B6-1605-41F9-AD98-0F8E0C26DFB0}" Platform="Linked"/>
 															</ActiveSourceList>
 														</Sound>
-														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_04" ID="{CD07C191-DFEE-411C-B9F3-16DD3759FBC1}" ShortID="228702582">
+														<Sound Name="Footstep_Wood_Boots_Walk_4" ID="{74B88663-AB2C-4D79-900F-92B8DC2FFDDE}" ShortID="121944780">
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -132,19 +139,19 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_04" ID="{278E473E-9973-4F7F-AE68-8B4170D2BFA6}">
+																<AudioFileSource Name="Footstep_Wood_Boots_Walk_4" ID="{6A23B977-A507-47DE-AD22-98C0B266A891}">
 																	<Language>SFX</Language>
-																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_04.wav</AudioFile>
+																	<AudioFile>Footstep_Wood_Boots_Walk_4.WAV</AudioFile>
 																	<MediaIDList>
-																		<MediaID ID="347476850"/>
+																		<MediaID ID="511535012"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
 															<ActiveSourceList>
-																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_04" ID="{278E473E-9973-4F7F-AE68-8B4170D2BFA6}" Platform="Linked"/>
+																<ActiveSource Name="Footstep_Wood_Boots_Walk_4" ID="{6A23B977-A507-47DE-AD22-98C0B266A891}" Platform="Linked"/>
 															</ActiveSourceList>
 														</Sound>
-														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_05" ID="{163656F3-A503-4767-81D0-C176F4DB12B9}" ShortID="281265875">
+														<Sound Name="Footstep_Wood_Boots_Walk_5" ID="{6BF39142-FA68-434C-8B6F-962272EFAC20}" ShortID="534113022">
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -154,19 +161,19 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_05" ID="{D5CD5136-BE99-41E8-BAEF-659DDBD7305F}">
+																<AudioFileSource Name="Footstep_Wood_Boots_Walk_5" ID="{5A3E0303-07E7-4912-B6A3-DA987EEF6737}">
 																	<Language>SFX</Language>
-																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_05.wav</AudioFile>
+																	<AudioFile>Footstep_Wood_Boots_Walk_5.WAV</AudioFile>
 																	<MediaIDList>
-																		<MediaID ID="797678794"/>
+																		<MediaID ID="868687405"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
 															<ActiveSourceList>
-																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_05" ID="{D5CD5136-BE99-41E8-BAEF-659DDBD7305F}" Platform="Linked"/>
+																<ActiveSource Name="Footstep_Wood_Boots_Walk_5" ID="{5A3E0303-07E7-4912-B6A3-DA987EEF6737}" Platform="Linked"/>
 															</ActiveSourceList>
 														</Sound>
-														<Sound Name="FTSP_Creaking_Wood_Floor_Mono_06" ID="{7E019A32-CE91-444B-9CCB-04F03CDD7888}" ShortID="410483925">
+														<Sound Name="Footstep_Wood_Boots_Walk_6" ID="{55AB36DA-596D-4B2E-AD6D-3472EC56396D}" ShortID="215936476">
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -176,16 +183,16 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="FTSP_Creaking_Wood_Floor_Mono_06" ID="{FE21CFF6-C547-4C00-873C-2F9242680EBE}">
+																<AudioFileSource Name="Footstep_Wood_Boots_Walk_6" ID="{9C6C313A-7AA8-4CAD-BC1A-259B23F049EC}">
 																	<Language>SFX</Language>
-																	<AudioFile>FTSP_Creaking_Wood_Floor_Mono_06.wav</AudioFile>
+																	<AudioFile>Footstep_Wood_Boots_Walk_6.WAV</AudioFile>
 																	<MediaIDList>
-																		<MediaID ID="595859147"/>
+																		<MediaID ID="340257711"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
 															<ActiveSourceList>
-																<ActiveSource Name="FTSP_Creaking_Wood_Floor_Mono_06" ID="{FE21CFF6-C547-4C00-873C-2F9242680EBE}" Platform="Linked"/>
+																<ActiveSource Name="Footstep_Wood_Boots_Walk_6" ID="{9C6C313A-7AA8-4CAD-BC1A-259B23F049EC}" Platform="Linked"/>
 															</ActiveSourceList>
 														</Sound>
 													</ChildrenList>
@@ -888,6 +895,150 @@
 														</Sound>
 													</ChildrenList>
 												</RandomSequenceContainer>
+												<RandomSequenceContainer Name="Water" ID="{A6F605D3-6081-41EC-B708-103CCABCFD69}" ShortID="653211011">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<Sound Name="FootstepWater_001" ID="{DAB78349-898B-4080-ABA4-CE7DEAB41AB9}" ShortID="442435788">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FootstepWater_001" ID="{6221C9C0-B14E-4167-B2B6-1C8FA6D1532F}">
+																	<Language>SFX</Language>
+																	<AudioFile>FootstepWater_001.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="19318317"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FootstepWater_001" ID="{6221C9C0-B14E-4167-B2B6-1C8FA6D1532F}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FootstepWater_002" ID="{2D6C39EB-6F58-48EE-838E-0306265E59C2}" ShortID="294301780">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FootstepWater_002" ID="{6576F348-C194-4207-9031-36F6A55E3861}">
+																	<Language>SFX</Language>
+																	<AudioFile>FootstepWater_002.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="1011627512"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FootstepWater_002" ID="{6576F348-C194-4207-9031-36F6A55E3861}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FootstepWater_003" ID="{857CBB4A-AA57-4033-8DBE-1D48AEAA6D93}" ShortID="566243705">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FootstepWater_003" ID="{4E7148E4-7B75-4DF2-9E57-B4C9455FDC91}">
+																	<Language>SFX</Language>
+																	<AudioFile>FootstepWater_003.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="884462893"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FootstepWater_003" ID="{4E7148E4-7B75-4DF2-9E57-B4C9455FDC91}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FootstepWater_004" ID="{CBDFB54B-ACA4-4CD2-93EF-6F51E07716F1}" ShortID="771926667">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FootstepWater_004" ID="{EC32038B-15FC-4A00-AB73-2E37C3E184C3}">
+																	<Language>SFX</Language>
+																	<AudioFile>FootstepWater_004.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="856333236"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FootstepWater_004" ID="{EC32038B-15FC-4A00-AB73-2E37C3E184C3}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FootstepWater_005" ID="{5612F397-2FD4-430F-A0D9-64D974B6B3DC}" ShortID="276130891">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FootstepWater_005" ID="{F3EF9659-7FE9-481F-8D7D-BAD4DC391BC3}">
+																	<Language>SFX</Language>
+																	<AudioFile>FootstepWater_005.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="969778917"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FootstepWater_005" ID="{F3EF9659-7FE9-481F-8D7D-BAD4DC391BC3}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="FootstepWater_006" ID="{9B9733B6-CDCC-4203-BEF7-D9C157E06CA1}" ShortID="369016670">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="FootstepWater_006" ID="{3BFBC74D-43A1-4B33-80EA-44DFB3D76567}">
+																	<Language>SFX</Language>
+																	<AudioFile>FootstepWater_006.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="1027678775"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="FootstepWater_006" ID="{3BFBC74D-43A1-4B33-80EA-44DFB3D76567}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+													</ChildrenList>
+												</RandomSequenceContainer>
 											</ChildrenList>
 											<GroupingInfo>
 												<GroupingBehaviorList>
@@ -905,6 +1056,9 @@
 													</GroupingBehavior>
 													<GroupingBehavior>
 														<ItemRef Name="Sand" ID="{7132724C-AC40-4B38-A64F-1706F868F9DC}"/>
+													</GroupingBehavior>
+													<GroupingBehavior>
+														<ItemRef Name="Water" ID="{A6F605D3-6081-41EC-B708-103CCABCFD69}"/>
 													</GroupingBehavior>
 													<GroupingBehavior>
 														<ItemRef Name="Pavement" ID="{7D0681DA-5F56-4D0A-B3A9-6F95109BB2CF}"/>
@@ -927,6 +1081,12 @@
 														<SwitchRef Name="Gravel" ID="{A0202C6C-3C9D-4AD1-AE76-4FBFA8B9FFB2}"/>
 														<ItemList>
 															<ItemRef Name="Ground" ID="{1960C21A-A1E4-43FD-A03B-604D84455F04}"/>
+														</ItemList>
+													</Grouping>
+													<Grouping>
+														<SwitchRef Name="Water" ID="{7C458490-C40A-4137-A66F-4CF5A003D2DD}"/>
+														<ItemList>
+															<ItemRef Name="Water" ID="{A6F605D3-6081-41EC-B708-103CCABCFD69}"/>
 														</ItemList>
 													</Grouping>
 													<Grouping>
