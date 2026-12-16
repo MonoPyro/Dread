@@ -85,6 +85,32 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Musics" ID="{3C63721C-6572-478B-989C-CFB146513891}" ShortID="246645765">
+					<ChildrenList>
+						<Event Name="Event_Play_MainMenuMusic" ID="{2489352F-8BF6-4340-BDDF-B82427E5CF32}">
+							<ChildrenList>
+								<Action Name="" ID="{BBAB6C80-F75D-45DA-80D4-6A51EFF7F327}" ShortID="102316967">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Trigg &amp; Gusset - Under the Blackbridge" ID="{2334E251-8645-47CB-942F-654850F1B6BB}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Event_Play_InGameMusic" ID="{C27A4615-3254-4188-88BB-9287BECB4FE3}">
+							<ChildrenList>
+								<Action Name="" ID="{F484A8CE-40BD-49EA-9228-CF0129CFDD5F}" ShortID="312375139">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Trigg &amp; Gusset - Dark Waters" ID="{7B84F102-B275-462D-B43B-F2C9B0641F07}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

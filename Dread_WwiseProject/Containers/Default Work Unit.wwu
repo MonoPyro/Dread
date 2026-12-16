@@ -1297,7 +1297,82 @@
 								<Folder Name="Puzzles" ID="{46AB3EA1-BCBB-4DFD-95B7-E0FA98635367}" ShortID="46589963"/>
 								<Folder Name="Environment" ID="{F4402251-65D6-46B0-A379-8D2D5E24E1FB}" ShortID="764724132"/>
 								<Folder Name="Stairs&amp;Surface" ID="{043A0875-814D-4BBF-992F-BA94BF4375DC}" ShortID="967671679"/>
-								<Folder Name="Music" ID="{ADD4F353-0E92-43CC-AB23-F12CD6F7BA49}" ShortID="180578858"/>
+								<Folder Name="Music" ID="{ADD4F353-0E92-43CC-AB23-F12CD6F7BA49}" ShortID="180578858">
+									<ChildrenList>
+										<Sound Name="Trigg &amp; Gusset - Dark Waters" ID="{7B84F102-B275-462D-B43B-F2C9B0641F07}" ShortID="682632565">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Trigg &amp; Gusset - Dark Waters" ID="{31F5FB7B-1B99-429D-8EC3-03B5BAF7C1AD}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="3"/>
+														<Property Name="FadeInShape" Type="int16" Value="6"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="3"/>
+														<Property Name="FadeOutShape" Type="int16" Value="6"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Trigg &amp; Gusset - Dark Waters.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="888285552"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Trigg &amp; Gusset - Dark Waters" ID="{31F5FB7B-1B99-429D-8EC3-03B5BAF7C1AD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Trigg &amp; Gusset - Under the Blackbridge" ID="{2334E251-8645-47CB-942F-654850F1B6BB}" ShortID="565825893">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Trigg &amp; Gusset - Under the Blackbridge" ID="{D10BB92F-729E-43FC-AAB0-4AA38F152362}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="3"/>
+														<Property Name="FadeInShape" Type="int16" Value="6"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="3"/>
+														<Property Name="FadeOutShape" Type="int16" Value="6"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Trigg &amp; Gusset - Under the Blackbridge.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="39819050"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Trigg &amp; Gusset - Under the Blackbridge" ID="{D10BB92F-729E-43FC-AAB0-4AA38F152362}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
 								<Folder Name="UI" ID="{FAE82CF9-AE2E-4F30-9FDE-A089C0FE2C3D}" ShortID="29192887"/>
 							</ChildrenList>
 						</PropertyContainer>

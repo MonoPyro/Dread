@@ -45,6 +45,11 @@
 								<Property Name="InitialValue" Type="Real64" Value="0"/>
 							</PropertyList>
 						</GameParameter>
+						<GameParameter Name="MasterVolume" ID="{51269A4E-C834-4168-AA71-4D0AEAAC4CFD}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="100"/>
+							</PropertyList>
+						</GameParameter>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

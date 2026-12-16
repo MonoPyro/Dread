@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{9E8B4C74-C823-B6D4-0B31-725C849EEF20}",
+    "Hash": "{1376B698-2F45-C026-051F-4BE98CA3A52A}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -175,6 +175,12 @@
       "Name": "Power_Level",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\Power_Level",
       "GUID": "{3B7083B3-8B64-4397-9D04-3E6834CDE615}"
+     },
+     {
+      "Id": "2918011349",
+      "Name": "MasterVolume",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Dread\\MasterVolume",
+      "GUID": "{51269A4E-C834-4168-AA71-4D0AEAAC4CFD}"
      },
      {
       "Id": "3500930664",
@@ -541,6 +547,6 @@
     ]
    }
   ],
-  "FileHash": "{E27F37C6-7F4F-4C1F-D8DA-ECEF3D07E5D7}"
+  "FileHash": "{702D85D2-6FBA-BA2E-17D9-1266258F48A6}"
  }
 }

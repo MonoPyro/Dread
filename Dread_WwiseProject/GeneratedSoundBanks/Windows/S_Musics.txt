@@ -1,0 +1,8 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1175607750	Event_Play_MainMenuMusic			\Default Work Unit\Musics\Event_Play_MainMenuMusic	
+	3221126869	Event_Play_InGameMusic			\Default Work Unit\Musics\Event_Play_InGameMusic	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	39819050	Trigg & Gusset - Under the Blackbridge	.cache\E9\{E9C969CA-3676-0952-6CA7-71EEF111D0E4}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Music\Trigg & Gusset - Under the Blackbridge		38674528
+	888285552	Trigg & Gusset - Dark Waters	.cache\40\{40D31BD4-4C55-4EC2-2C9B-630B79D7501C}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Music\Trigg & Gusset - Dark Waters		42229856
+

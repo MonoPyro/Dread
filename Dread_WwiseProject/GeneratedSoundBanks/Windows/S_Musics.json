@@ -1,0 +1,65 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1551487195",
+    "Type": "User",
+    "GUID": "{0A06C73E-614C-4B8E-ACD7-EF16B47F287C}",
+    "Language": "SFX",
+    "Hash": "{462643EA-3F42-EA44-637C-63DC8D40BCD9}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Musics\\S_Musics",
+    "ShortName": "S_Musics",
+    "Path": "S_Musics.bnk",
+    "Media": [
+     {
+      "Id": "39819050",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Trigg & Gusset - Under the Blackbridge.wav",
+      "CachePath": "E9/{E9C969CA-3676-0952-6CA7-71EEF111D0E4}.wem"
+     },
+     {
+      "Id": "888285552",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Trigg & Gusset - Dark Waters.wav",
+      "CachePath": "40/{40D31BD4-4C55-4EC2-2C9B-630B79D7501C}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3221126869",
+      "Name": "Event_Play_InGameMusic",
+      "ObjectPath": "\\Events\\Default Work Unit\\Musics\\Event_Play_InGameMusic",
+      "GUID": "{C27A4615-3254-4188-88BB-9287BECB4FE3}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "888285552"
+       }
+      ]
+     },
+     {
+      "Id": "1175607750",
+      "Name": "Event_Play_MainMenuMusic",
+      "ObjectPath": "\\Events\\Default Work Unit\\Musics\\Event_Play_MainMenuMusic",
+      "GUID": "{2489352F-8BF6-4340-BDDF-B82427E5CF32}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "39819050"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{563AB78B-9BF2-9CFC-DA21-FF8BD22933D5}"
+ }
+}

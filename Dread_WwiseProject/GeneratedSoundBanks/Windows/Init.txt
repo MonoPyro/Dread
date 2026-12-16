@@ -26,6 +26,9 @@ State	ID	Name	State Group			Notes
 	4072605218	Clue	Group_Puzzle			
 	4249573878	Solved	Group_Puzzle			
 
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	2918011349	MasterVolume			\Default Work Unit\Dread\MasterVolume	
+
 Audio Bus	ID	Name			Wwise Object Path	Notes
 	393239870	SFX			\Default Work Unit\Dread\Main Audio Bus\SFX	
 	1117531639	Amb			\Default Work Unit\Dread\Main Audio Bus\Amb	
