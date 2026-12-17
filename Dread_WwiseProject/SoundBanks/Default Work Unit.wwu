@@ -8,6 +8,7 @@
 						<SoundBank Name="S_Footsteps" ID="{04E96C6A-7B05-4F23-BFAB-A6201CDAA6B8}">
 							<ObjectInclusionList>
 								<ObjectRef Name="Event_Play_Switch_Footsteps" ID="{A0C8238B-7D39-4F44-997E-2A2B2CDB0178}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+								<ObjectRef Name="water-splash" ID="{2C2CC10F-CE89-4FDD-B70D-0C5F2D437A3D}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}" Origin="Manual" Filter="7"/>
 							</ObjectInclusionList>
 							<ObjectExclusionList/>
 							<GameSyncExclusionList/>
@@ -16,9 +17,12 @@
 				</Folder>
 				<Folder Name="Objects" ID="{9FC58A0E-D3BA-46BA-875D-4E088C7E4D1D}" ShortID="540401046">
 					<ChildrenList>
-						<SoundBank Name="S_PickUp" ID="{73D6A2E4-034F-4978-8D17-9B0A182B56FF}">
+						<SoundBank Name="S_Objects" ID="{73D6A2E4-034F-4978-8D17-9B0A182B56FF}">
 							<ObjectInclusionList>
 								<ObjectRef Name="Event_Play_PickUpObject" ID="{1B9D52DD-7F1D-402A-916E-C0558E39C9BF}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+								<ObjectRef Name="Event_Play_Lights_flicker" ID="{9090314F-7A11-4748-89C8-FCD3E3C63EE7}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+								<ObjectRef Name="Event_Play_Lights_electrical_noises" ID="{99B80BD1-021C-4898-AB5F-76E2ADC18FAC}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+								<ObjectRef Name="Event_Play_Phone_ringing" ID="{0E8C4767-4AB0-4C44-AF66-C8398A8E8716}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
 							</ObjectInclusionList>
 							<ObjectExclusionList/>
 							<GameSyncExclusionList/>

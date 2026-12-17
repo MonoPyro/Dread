@@ -1,0 +1,120 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2939310989",
+    "Type": "User",
+    "GUID": "{73D6A2E4-034F-4978-8D17-9B0A182B56FF}",
+    "Language": "SFX",
+    "Hash": "{B246A218-E72A-95DA-0F88-9624DD8A00FC}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Objects\\S_Objects",
+    "ShortName": "S_Objects",
+    "Path": "S_Objects.bnk",
+    "Media": [
+     {
+      "Id": "109087850",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Phone-ringing.wav",
+      "CachePath": "2F/{2F213CAD-2009-33D4-B2C5-3F89F8779B5E}.wem"
+     },
+     {
+      "Id": "482346995",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PickUpObject2.wav",
+      "CachePath": "64/{64B5DD5B-4C55-1FEE-A4FB-76B47A16B77A}.wem"
+     },
+     {
+      "Id": "528454756",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Lights-flicker.wav",
+      "CachePath": "B3/{B3C8A516-624A-1031-6709-A1CAA6862A8F}.wem"
+     },
+     {
+      "Id": "558842475",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "factory-fluorescent-light-buzz.wav",
+      "CachePath": "15/{151694CD-4B9E-2A15-DDFE-0C8BA692A771}.wem"
+     },
+     {
+      "Id": "680201504",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Lights-flicker2.wav",
+      "CachePath": "34/{344D4A48-B25B-D0D4-BF70-31A5C7CEF7D8}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "4060616281",
+      "Name": "Event_Play_Lights_electrical_noises",
+      "ObjectPath": "\\Events\\Default Work Unit\\Objects\\Event_Play_Lights_electrical_noises",
+      "GUID": "{99B80BD1-021C-4898-AB5F-76E2ADC18FAC}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "558842475"
+       }
+      ]
+     },
+     {
+      "Id": "3327849113",
+      "Name": "Event_Play_Lights_flicker",
+      "ObjectPath": "\\Events\\Default Work Unit\\Objects\\Event_Play_Lights_flicker",
+      "GUID": "{9090314F-7A11-4748-89C8-FCD3E3C63EE7}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.744875",
+      "DurationMax": "0.7595",
+      "MediaRefs": [
+       {
+        "Id": "528454756"
+       },
+       {
+        "Id": "680201504"
+       }
+      ]
+     },
+     {
+      "Id": "2530619218",
+      "Name": "Event_Play_Phone_ringing",
+      "ObjectPath": "\\Events\\Default Work Unit\\Objects\\Event_Play_Phone_ringing",
+      "GUID": "{0E8C4767-4AB0-4C44-AF66-C8398A8E8716}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "109087850"
+       }
+      ]
+     },
+     {
+      "Id": "2533760062",
+      "Name": "Event_Play_PickUpObject",
+      "ObjectPath": "\\Events\\Default Work Unit\\Objects\\Event_Play_PickUpObject",
+      "GUID": "{1B9D52DD-7F1D-402A-916E-C0558E39C9BF}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.7102948",
+      "DurationMax": "0.7102948",
+      "MediaRefs": [
+       {
+        "Id": "482346995"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{94F9F542-4EFE-C721-9F94-6026B77254BF}"
+ }
+}

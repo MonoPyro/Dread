@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{0A06C73E-614C-4B8E-ACD7-EF16B47F287C}",
     "Language": "SFX",
-    "Hash": "{462643EA-3F42-EA44-637C-63DC8D40BCD9}",
+    "Hash": "{A317FEF2-3622-0F35-95F5-1633ED0E0E00}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Musics\\S_Musics",
     "ShortName": "S_Musics",
     "Path": "S_Musics.bnk",
@@ -60,6 +60,6 @@
     ]
    }
   ],
-  "FileHash": "{563AB78B-9BF2-9CFC-DA21-FF8BD22933D5}"
+  "FileHash": "{2E650C11-AE45-E7DB-3C5A-A7CF099652D8}"
  }
 }

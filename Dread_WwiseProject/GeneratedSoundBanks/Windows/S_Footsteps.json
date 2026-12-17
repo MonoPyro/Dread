@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{04E96C6A-7B05-4F23-BFAB-A6201CDAA6B8}",
     "Language": "SFX",
-    "Hash": "{1AB845A4-25B2-AB15-D624-CB672E29BFEB}",
+    "Hash": "{9DF634C4-1C31-D795-8FA3-FD1A8CAC2E75}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Movements\\S_Footsteps",
     "ShortName": "S_Footsteps",
     "Path": "S_Footsteps.bnk",
@@ -264,6 +264,14 @@
       "CachePath": "D2/{D2E0539F-AA94-784F-C0E7-4FA61E287DC7}.wem"
      },
      {
+      "Id": "956691669",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "water-splash.wav",
+      "CachePath": "41/{41488C53-CC6B-219F-0F36-537AF1D526BC}.wem"
+     },
+     {
       "Id": "969778917",
       "Language": "SFX",
       "Streaming": "false",
@@ -501,6 +509,20 @@
         ]
        }
       ]
+     },
+     {
+      "Id": "1940112138",
+      "Name": "Event_Play_water_splash",
+      "ObjectPath": "\\Events\\Default Work Unit\\Event_Play_water_splash",
+      "GUID": "{7125A8B1-67E3-4355-B06F-7B26140457C1}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.512",
+      "DurationMax": "4.512",
+      "MediaRefs": [
+       {
+        "Id": "956691669"
+       }
+      ]
      }
     ],
     "SwitchGroups": [
@@ -557,6 +579,6 @@
     ]
    }
   ],
-  "FileHash": "{0690D527-72B4-5889-0420-9BFB6376DA35}"
+  "FileHash": "{A2BC01D6-C412-E2C3-9F12-C92540E10111}"
  }
 }

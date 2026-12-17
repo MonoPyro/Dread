@@ -31,6 +31,39 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="Event_Play_Phone_ringing" ID="{0E8C4767-4AB0-4C44-AF66-C8398A8E8716}">
+							<ChildrenList>
+								<Action Name="" ID="{8015FEEE-663D-47E3-8840-A3AFF35BCAF2}" ShortID="1014827482">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Phone-ringing" ID="{BD037C02-77D7-4E27-86FC-DD1F903A098D}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Event_Play_Lights_electrical_noises" ID="{99B80BD1-021C-4898-AB5F-76E2ADC18FAC}">
+							<ChildrenList>
+								<Action Name="" ID="{469F5311-5281-4E04-A57F-D142F9E345D4}" ShortID="1036000724">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="factory-fluorescent-light-buzz" ID="{5E5F1733-18D9-41BD-B798-79D0A57CE6C6}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Event_Play_Lights_flicker" ID="{9090314F-7A11-4748-89C8-FCD3E3C63EE7}">
+							<ChildrenList>
+								<Action Name="" ID="{BCADA048-3826-4B93-8723-536DDC41C521}" ShortID="907449314">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_LightFlicker" ID="{6BEF211A-984E-42A0-979E-75A14D4A013A}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Player" ID="{AC0C0AD3-F298-4AC9-A191-79516438668C}" ShortID="966119190">
@@ -111,6 +144,17 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Event Name="Event_Play_water_splash" ID="{7125A8B1-67E3-4355-B06F-7B26140457C1}">
+					<ChildrenList>
+						<Action Name="" ID="{D49CA1D7-6685-4EFA-92C3-98B35724CA43}" ShortID="486710991">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="water-splash" ID="{2C2CC10F-CE89-4FDD-B70D-0C5F2D437A3D}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

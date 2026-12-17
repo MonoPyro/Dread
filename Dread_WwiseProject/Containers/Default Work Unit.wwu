@@ -1110,6 +1110,37 @@
 												</GroupingList>
 											</GroupingInfo>
 										</SwitchContainer>
+										<Sound Name="water-splash" ID="{2C2CC10F-CE89-4FDD-B70D-0C5F2D437A3D}" ShortID="263090066">
+											<PropertyList>
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="water-splash" ID="{F4E3798B-F19F-48C9-ABF1-6337CCA86C75}">
+													<Language>SFX</Language>
+													<AudioFile>water-splash.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="956691669"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="water-splash" ID="{F4E3798B-F19F-48C9-ABF1-6337CCA86C75}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
 									</ChildrenList>
 								</Folder>
 								<Folder Name="Ambiances" ID="{62471B38-E583-4A2E-8AA9-1AA305102562}" ShortID="89208906"/>
@@ -1145,35 +1176,14 @@
 								</Folder>
 								<Folder Name="Objects" ID="{FFCA0A85-A667-422E-8346-EAC34DEB24E1}" ShortID="808113839">
 									<ChildrenList>
-										<Sound Name="PickUpObject" ID="{114C67D8-AE97-4F5B-AD05-030F5E7B682D}" ShortID="890710802">
-											<PropertyList>
-												<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Conversion">
-													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
-												</Reference>
-												<Reference Name="OutputBus">
-													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
-												</Reference>
-												<Reference Name="UserAuxSend0">
-													<ObjectRef Name="Aux_Reverb_Room" ID="{F5F4BE40-6028-4088-8A06-B07C0DE717F2}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
-												</Reference>
-											</ReferenceList>
-											<ChildrenList>
-												<AudioFileSource Name="PickUpObject" ID="{60956702-46C1-48C2-89CD-BD295A50D2B0}">
-													<Language>SFX</Language>
-													<AudioFile>PickUpObject.wav</AudioFile>
-													<MediaIDList>
-														<MediaID ID="811537793"/>
-													</MediaIDList>
-												</AudioFileSource>
-											</ChildrenList>
-											<ActiveSourceList>
-												<ActiveSource Name="PickUpObject" ID="{60956702-46C1-48C2-89CD-BD295A50D2B0}" Platform="Linked"/>
-											</ActiveSourceList>
-										</Sound>
 										<Sound Name="PickUpObject2" ID="{E0160C28-9B76-470C-9B3E-E58ABFC50546}" ShortID="740899833">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -1195,6 +1205,145 @@
 												<ActiveSource Name="PickUpObject2" ID="{9A70B610-DC82-44E5-AE64-B0299038857C}" Platform="Linked"/>
 											</ActiveSourceList>
 										</Sound>
+										<Sound Name="Phone-ringing" ID="{BD037C02-77D7-4E27-86FC-DD1F903A098D}" ShortID="688549298">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Phone-ringing" ID="{580FDE7C-F1CB-4A0C-8436-A425E05FA72C}">
+													<Language>SFX</Language>
+													<AudioFile>Phone-ringing.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="109087850"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Phone-ringing" ID="{580FDE7C-F1CB-4A0C-8436-A425E05FA72C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="factory-fluorescent-light-buzz" ID="{5E5F1733-18D9-41BD-B798-79D0A57CE6C6}" ShortID="994014985">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-20</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="factory-fluorescent-light-buzz" ID="{09DD71AF-AEF1-48E0-9C52-AE2D2444A83F}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="3"/>
+														<Property Name="FadeInShape" Type="int16" Value="6"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="3"/>
+														<Property Name="FadeOutShape" Type="int16" Value="6"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>factory-fluorescent-light-buzz.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="558842475"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="factory-fluorescent-light-buzz" ID="{09DD71AF-AEF1-48E0-9C52-AE2D2444A83F}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<RandomSequenceContainer Name="R_LightFlicker" ID="{6BEF211A-984E-42A0-979E-75A14D4A013A}" ShortID="457940377">
+											<PropertyList>
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<Sound Name="Lights-flicker2" ID="{073FC125-3F36-4752-AFDA-0AAAC79291EF}" ShortID="362773361">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="Lights-flicker2" ID="{A52E6D3D-BF1C-4B62-9468-44DA9A06243E}">
+															<PropertyList>
+																<Property Name="FadeOutDuration" Type="Real64" Value="0.2"/>
+															</PropertyList>
+															<Language>SFX</Language>
+															<AudioFile>Lights-flicker2.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="680201504"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="Lights-flicker2" ID="{A52E6D3D-BF1C-4B62-9468-44DA9A06243E}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="Lights-flicker" ID="{2DAE5C5E-BBDC-4CF6-BA7D-EBA208AC8E3E}" ShortID="240390372">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="Lights-flicker" ID="{9BC2B7B1-560F-4C17-9DED-5616AD009840}">
+															<PropertyList>
+																<Property Name="FadeOutDuration" Type="Real64" Value="0.2"/>
+																<Property Name="LoopBegin" Type="Real64" Value="0"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+															</PropertyList>
+															<Language>SFX</Language>
+															<AudioFile>Lights-flicker.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="528454756"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="Lights-flicker" ID="{9BC2B7B1-560F-4C17-9DED-5616AD009840}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+											</ChildrenList>
+										</RandomSequenceContainer>
 									</ChildrenList>
 								</Folder>
 								<Folder Name="Doors" ID="{11E5B129-AF89-4708-A803-FF439EBC1B8E}" ShortID="699438569">
@@ -1304,7 +1453,7 @@
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-10</Value>
+														<Value>-20</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>

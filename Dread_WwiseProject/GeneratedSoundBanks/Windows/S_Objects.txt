@@ -1,0 +1,13 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2530619218	Event_Play_Phone_ringing			\Default Work Unit\Objects\Event_Play_Phone_ringing	
+	2533760062	Event_Play_PickUpObject			\Default Work Unit\Objects\Event_Play_PickUpObject	
+	3327849113	Event_Play_Lights_flicker			\Default Work Unit\Objects\Event_Play_Lights_flicker	
+	4060616281	Event_Play_Lights_electrical_noises			\Default Work Unit\Objects\Event_Play_Lights_electrical_noises	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	109087850	Phone-ringing	.cache\2F\{2F213CAD-2009-33D4-B2C5-3F89F8779B5E}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Objects\Phone-ringing		1428576
+	482346995	PickUpObject2	.cache\64\{64B5DD5B-4C55-1FEE-A4FB-76B47A16B77A}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Objects\PickUpObject2		125392
+	528454756	Lights-flicker	.cache\B3\{B3C8A516-624A-1031-6709-A1CAA6862A8F}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Objects\R_LightFlicker\Lights-flicker		71604
+	558842475	factory-fluorescent-light-buzz	.cache\15\{151694CD-4B9E-2A15-DDFE-0C8BA692A771}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Objects\factory-fluorescent-light-buzz		16298592
+	680201504	Lights-flicker2	.cache\34\{344D4A48-B25B-D0D4-BF70-31A5C7CEF7D8}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Objects\R_LightFlicker\Lights-flicker2		73008
+

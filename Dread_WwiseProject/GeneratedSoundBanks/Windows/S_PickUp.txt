@@ -1,6 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	2533760062	Event_Play_PickUpObject			\Default Work Unit\Objects\Event_Play_PickUpObject	
-
-In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
-	482346995	PickUpObject2	.cache\64\{64B5DD5B-4C55-1FEE-A4FB-76B47A16B77A}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Objects\PickUpObject2		125392
-

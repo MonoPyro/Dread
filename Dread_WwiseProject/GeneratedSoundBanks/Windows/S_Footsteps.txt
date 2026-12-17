@@ -1,4 +1,5 @@
 Event	ID	Name			Wwise Object Path	Notes
+	1940112138	Event_Play_water_splash			\Default Work Unit\Event_Play_water_splash	
 	4099058107	Event_Play_Switch_Footsteps			\Default Work Unit\Movements\Event_Play_Switch_Footsteps	
 
 Switch Group	ID	Name			Wwise Object Path	Notes
@@ -45,6 +46,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	868687405	Footstep_Wood_Boots_Walk_5	.cache\5F\{5FDCD07E-A533-6512-44B8-7C2AFC28DD24}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Wood\Footstep_Wood_Boots_Walk_5		59290
 	884462893	FootstepWater_003	.cache\EC\{ECE9339A-644C-F6C5-1484-2A23A762037B}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Water\FootstepWater_003		239576
 	938025142	FTSP_Ground_Mono_02	.cache\D2\{D2E0539F-AA94-784F-C0E7-4FA61E287DC7}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Ground\FTSP_Ground_Mono_02		56928
+	956691669	water-splash	.cache\41\{41488C53-CC6B-219F-0F36-537AF1D526BC}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\water-splash		866400
 	969778917	FootstepWater_005	.cache\27\{275599AB-040C-3514-0EBB-B0E7195DE5A1}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Water\FootstepWater_005		239576
 	1011627512	FootstepWater_002	.cache\4C\{4C1980C1-9B82-7CA7-892D-DB7504061C8E}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Water\FootstepWater_002		239576
 	1027678775	FootstepWater_006	.cache\5C\{5C98D5CB-17DF-FC55-BF9B-9AD3919F8233}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\Movements\Switch_Footsteps\Water\FootstepWater_006		239576
