@@ -513,7 +513,7 @@
      {
       "Id": "1940112138",
       "Name": "Event_Play_water_splash",
-      "ObjectPath": "\\Events\\Default Work Unit\\Event_Play_water_splash",
+      "ObjectPath": "\\Events\\Default Work Unit\\Movements\\Event_Play_water_splash",
       "GUID": "{7125A8B1-67E3-4355-B06F-7B26140457C1}",
       "DurationType": "OneShot",
       "DurationMin": "4.512",
@@ -579,6 +579,6 @@
     ]
    }
   ],
-  "FileHash": "{A2BC01D6-C412-E2C3-9F12-C92540E10111}"
+  "FileHash": "{EBB2102C-6FCA-A953-3DEC-9E2BD3844F72}"
  }
 }

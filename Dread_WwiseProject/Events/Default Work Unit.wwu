@@ -16,6 +16,17 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="Event_Play_water_splash" ID="{7125A8B1-67E3-4355-B06F-7B26140457C1}">
+							<ChildrenList>
+								<Action Name="" ID="{D49CA1D7-6685-4EFA-92C3-98B35724CA43}" ShortID="486710991">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="water-splash" ID="{2C2CC10F-CE89-4FDD-B70D-0C5F2D437A3D}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Objects" ID="{EFFAD50F-D18E-47D1-A50C-17975C860A40}" ShortID="390453056">
@@ -144,17 +155,32 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
-				<Event Name="Event_Play_water_splash" ID="{7125A8B1-67E3-4355-B06F-7B26140457C1}">
+				<Folder Name="UI" ID="{B6218A9F-95CC-4ACF-8E89-C3F7F6E3A2D8}" ShortID="686375965">
 					<ChildrenList>
-						<Action Name="" ID="{D49CA1D7-6685-4EFA-92C3-98B35724CA43}" ShortID="486710991">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="water-splash" ID="{2C2CC10F-CE89-4FDD-B70D-0C5F2D437A3D}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
+						<Event Name="Event_Play_ui_mouse_click" ID="{C637E409-FBE3-45F8-AA32-171BECD5EB0E}">
+							<ChildrenList>
+								<Action Name="" ID="{D6E1B4EA-05D6-4C48-A45D-F5053F371EE5}" ShortID="655445964">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ui-mouse-click" ID="{6115821A-2DE7-4740-997C-D0121DE8CA96}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Event_Play_ui_mouse_hover" ID="{B050F114-B5F7-477A-9D63-50B84915A5BC}">
+							<ChildrenList>
+								<Action Name="" ID="{6602CC6A-7220-4389-9F9F-88A78B25AA33}" ShortID="944014108">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ui-mouse-hover" ID="{30302F7D-6161-49D0-AC40-A356C07EE48D}" WorkUnitID="{AE6C8724-CF3D-48DF-BFFF-D8D5D0963C18}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
-				</Event>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

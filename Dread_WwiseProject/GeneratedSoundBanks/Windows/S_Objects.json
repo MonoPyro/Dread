@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{73D6A2E4-034F-4978-8D17-9B0A182B56FF}",
     "Language": "SFX",
-    "Hash": "{B246A218-E72A-95DA-0F88-9624DD8A00FC}",
+    "Hash": "{2228CD34-91EB-0046-2D5F-EF0E8226F5D0}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Objects\\S_Objects",
     "ShortName": "S_Objects",
     "Path": "S_Objects.bnk",
@@ -115,6 +115,6 @@
     ]
    }
   ],
-  "FileHash": "{94F9F542-4EFE-C721-9F94-6026B77254BF}"
+  "FileHash": "{C0E16221-A64C-98B8-A584-71EBC127F8CC}"
  }
 }

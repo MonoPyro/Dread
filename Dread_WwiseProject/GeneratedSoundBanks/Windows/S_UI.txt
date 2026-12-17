@@ -1,0 +1,8 @@
+Event	ID	Name			Wwise Object Path	Notes
+	689337416	Event_Play_ui_mouse_click			\Default Work Unit\UI\Event_Play_ui_mouse_click	
+	1581194822	Event_Play_ui_mouse_hover			\Default Work Unit\UI\Event_Play_ui_mouse_hover	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	709476300	ui-mouse-hover	.cache\8D\{8DF8BBDA-7815-8381-5699-A54389C58FCF}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\UI\ui-mouse-hover		4704
+	821094415	ui-mouse-click	.cache\50\{50F25F14-0D27-61DB-4C89-18A2113EC822}.wem		\Containers\Default Work Unit\Dread\Mix_Dread\UI\ui-mouse-click		101472
+

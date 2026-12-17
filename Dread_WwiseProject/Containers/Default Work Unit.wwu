@@ -1273,7 +1273,6 @@
 										</Sound>
 										<RandomSequenceContainer Name="R_LightFlicker" ID="{6BEF211A-984E-42A0-979E-75A14D4A013A}" ShortID="457940377">
 											<PropertyList>
-												<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
 												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
@@ -1291,6 +1290,10 @@
 											</ReferenceList>
 											<ChildrenList>
 												<Sound Name="Lights-flicker2" ID="{073FC125-3F36-4752-AFDA-0AAAC79291EF}" ShortID="362773361">
+													<PropertyList>
+														<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+														<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -1316,6 +1319,10 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="Lights-flicker" ID="{2DAE5C5E-BBDC-4CF6-BA7D-EBA208AC8E3E}" ShortID="240390372">
+													<PropertyList>
+														<Property Name="OverrideGameAuxSends" Type="bool" Value="True"/>
+														<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
@@ -1522,7 +1529,68 @@
 										</Sound>
 									</ChildrenList>
 								</Folder>
-								<Folder Name="UI" ID="{FAE82CF9-AE2E-4F30-9FDE-A089C0FE2C3D}" ShortID="29192887"/>
+								<Folder Name="UI" ID="{FAE82CF9-AE2E-4F30-9FDE-A089C0FE2C3D}" ShortID="29192887">
+									<ChildrenList>
+										<Sound Name="ui-mouse-click" ID="{6115821A-2DE7-4740-997C-D0121DE8CA96}" ShortID="1057821403">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-15</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ui-mouse-click" ID="{E49A761C-9145-4A8D-9301-F0AE08A21F88}">
+													<Language>SFX</Language>
+													<AudioFile>ui-mouse-click.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="821094415"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ui-mouse-click" ID="{E49A761C-9145-4A8D-9301-F0AE08A21F88}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ui-mouse-hover" ID="{30302F7D-6161-49D0-AC40-A356C07EE48D}" ShortID="75493870">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-15</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C377345-F591-480C-BADC-7E8394B06720}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{36B49B22-CF73-4F39-8494-1CEC9FCA5C94}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ui-mouse-hover" ID="{F5186E59-14F9-444F-9D69-3CF38BD6243E}">
+													<Language>SFX</Language>
+													<AudioFile>ui-mouse-hover.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="709476300"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ui-mouse-hover" ID="{F5186E59-14F9-444F-9D69-3CF38BD6243E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
 							</ChildrenList>
 						</PropertyContainer>
 					</ChildrenList>

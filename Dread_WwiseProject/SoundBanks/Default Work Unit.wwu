@@ -65,6 +65,18 @@
 						</SoundBank>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="UI" ID="{CE90EA8F-043A-48F4-BA2C-97FBB4EAB6D2}" ShortID="560194849">
+					<ChildrenList>
+						<SoundBank Name="S_UI" ID="{1B35C2C9-0DF9-4B82-806B-AC3D61C085EA}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Event_Play_ui_mouse_click" ID="{C637E409-FBE3-45F8-AA32-171BECD5EB0E}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+								<ObjectRef Name="Event_Play_ui_mouse_hover" ID="{B050F114-B5F7-477A-9D63-50B84915A5BC}" WorkUnitID="{D3B9FE60-C846-4C44-BC12-C7D936DE5DE2}" Origin="Manual" Filter="7"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundBanks>
